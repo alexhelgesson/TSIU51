@@ -1,0 +1,35 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.7</VERSION>
+ <DEVICE>"ATmega328P"</DEVICE>
+ <WORKING_DIR>X:\kurser\TSIU51\project\proj\joystick\JS_driver\JS_driver\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>X:\kurser\TSIU51\project\proj\joystick\JS_driver\JS_driver\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc\m328pdef.inc</FILE>
+  <FILE>X:\kurser\TSIU51\project\proj\joystick\JS_driver\JS_driver\JS_driver_variabels.asm</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>X:\kurser\TSIU51\project\proj\joystick\JS_driver\JS_driver\Debug\JS_driver.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>JS_driver.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>JS_driver.map</FILE>
+  <FILE>JS_driver.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <JOY_L_V><FILE>X:\kurser\TSIU51\project\proj\joystick\JS_driver\JS_driver\JS_driver_variabels.asm</FILE><LINE>1</LINE></JOY_L_V>
+  <JOY_L_H><FILE>X:\kurser\TSIU51\project\proj\joystick\JS_driver\JS_driver\JS_driver_variabels.asm</FILE><LINE>2</LINE></JOY_L_H>
+  <JOY_INIT><FILE>X:\kurser\TSIU51\project\proj\joystick\JS_driver\JS_driver\main.asm</FILE><LINE>14</LINE></JOY_INIT>
+  <READ_JOY_L><FILE>X:\kurser\TSIU51\project\proj\joystick\JS_driver\JS_driver\main.asm</FILE><LINE>28</LINE></READ_JOY_L>
+  <START_ADC><FILE>X:\kurser\TSIU51\project\proj\joystick\JS_driver\JS_driver\main.asm</FILE><LINE>48</LINE></START_ADC>
+  <GET_JOY_L_V><FILE>X:\kurser\TSIU51\project\proj\joystick\JS_driver\JS_driver\main.asm</FILE><LINE>55</LINE></GET_JOY_L_V>
+  <GET_JOY_L_H><FILE>X:\kurser\TSIU51\project\proj\joystick\JS_driver\JS_driver\main.asm</FILE><LINE>60</LINE></GET_JOY_L_H>
+  <waitforconv><FILE>X:\kurser\TSIU51\project\proj\joystick\JS_driver\JS_driver\main.asm</FILE><LINE>50</LINE></waitforconv>
+ </LABELS>
+</ASSEMBLER_INFO>
