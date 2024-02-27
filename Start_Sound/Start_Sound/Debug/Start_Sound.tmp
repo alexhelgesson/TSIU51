@@ -1,0 +1,35 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.7</VERSION>
+ <DEVICE>"ATmega328P"</DEVICE>
+ <WORKING_DIR>X:\Assembler_projects\Start_Sound\Start_Sound\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>X:\Assembler_projects\Start_Sound\Start_Sound\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc\m328pdef.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>X:\Assembler_projects\Start_Sound\Start_Sound\Debug\Start_Sound.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>Start_Sound.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>Start_Sound.map</FILE>
+  <FILE>Start_Sound.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <MAIN><FILE>X:\Assembler_projects\Start_Sound\Start_Sound\main.asm</FILE><LINE>9</LINE></MAIN>
+  <HW_INIT><FILE>X:\Assembler_projects\Start_Sound\Start_Sound\main.asm</FILE><LINE>44</LINE></HW_INIT>
+  <SOUND><FILE>X:\Assembler_projects\Start_Sound\Start_Sound\main.asm</FILE><LINE>18</LINE></SOUND>
+  <END><FILE>X:\Assembler_projects\Start_Sound\Start_Sound\main.asm</FILE><LINE>15</LINE></END>
+  <SOUND_LOOP><FILE>X:\Assembler_projects\Start_Sound\Start_Sound\main.asm</FILE><LINE>20</LINE></SOUND_LOOP>
+  <CYCLE><FILE>X:\Assembler_projects\Start_Sound\Start_Sound\main.asm</FILE><LINE>26</LINE></CYCLE>
+  <DELAY><FILE>X:\Assembler_projects\Start_Sound\Start_Sound\main.asm</FILE><LINE>33</LINE></DELAY>
+  <DELAY_OUTER><FILE>X:\Assembler_projects\Start_Sound\Start_Sound\main.asm</FILE><LINE>35</LINE></DELAY_OUTER>
+  <DELAY_INNER><FILE>X:\Assembler_projects\Start_Sound\Start_Sound\main.asm</FILE><LINE>37</LINE></DELAY_INNER>
+ </LABELS>
+</ASSEMBLER_INFO>
