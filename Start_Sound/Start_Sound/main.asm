@@ -1,5 +1,5 @@
 
-	.equ N = 50
+	.equ	SOUND_INTERVALL = 50
 	ldi			r16, HIGH(RAMEND)	;Initierar stacken
 	out			SPH, r16
 	ldi			r16, LOW(RAMEND)
@@ -23,25 +23,25 @@ SOUND_LOOP:
 	brne SOUND_LOOP
 	ret
 
-CYCLE:
+SOUND_CYCLE:
 	sbi PORTB, 1
 	call DELAY
 	cbi PORTB, 1
 	call DELAY
 	ret
 
-DELAY:
-	ldi r19, N
-DELAY_OUTER:
-	ldi r21, 2*N
-DELAY_INNER:
+SOUND_DELAY:
+	ldi r19, SOUND_INTERVALL
+sound_delay_outer:
+	ldi r21, 2*SOUND_INTERVALL
+sound_delay_inner:
 	dec r21
-	brne DELAY_INNER
+	brne sound_delay_inner
 	dec r19
-	brne DELAY_OUTER
+	brne sound_delay_outer
 	ret
 
-HW_INIT:
+SPEAKER_INIT:
 	ldi r16, $FF
 	out DDRB, r16
 	ret
