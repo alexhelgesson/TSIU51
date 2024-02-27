@@ -4,7 +4,7 @@
 	.org	SRAM_START
 
 ;variabels
-	.include	"JS_driver_variabels.asm"
+	.include	"JS_driver_variabels.asm"	;remove include later
 
 	.cseg
 	.org	$0
@@ -16,12 +16,12 @@ JOY_INIT:
 	clr		r16
 	;			  ENABLE	------------clk/32------------				
 	ldi		r16, (1<<ADEN)|(1<<ADPS2)|(0<<ADPS1)|(1<<ADPS0)
-	out		ADCSRA, r16
+	sts		ADCSRA, r16
 
 	clr		r16
 	;			  ------Vref 5v------	R-adjstd
 	ldi		r16, (0<<REFS1)|(0<<REFS0)|(0<<ADLAR)
-	out		ADMUX, r16
+	sts		ADMUX, r16
 
 	ret
 
@@ -29,26 +29,29 @@ READ_JOY_L:
 	lds		r16, ADMUX
 	;			  -----------------PC3-----------------
 	ldi		r16, (0<<MUX3)|(0<<MUX2)|(1<<MUX1)|(1<<MUX0)
-	out		ADMUX, r16
+	sts		ADMUX, r16
 	call	START_ADC
-	in		r16, ADCH
+	lds		r16, ADCH
 	call	GET_JOY_L_V
 	st		X, r16
 
 	lds		r16, ADMUX
 	;			  -----------------PC2-----------------
 	ldi		r16, (0<<MUX3)|(0<<MUX2)|(1<<MUX1)|(0<<MUX0)
-	out		ADMUX, r16
+	sts		ADMUX, r16
 	call	START_ADC
-	in		r16, ADCH
+	lds		r16, ADCH
 	call	GET_JOY_L_H
 	st		X, r16
 
 
 START_ADC:
-	sbi		ADCSRA, ADSC
+	lds		r16, ADCSRA
+	sbr		r16, ADSC
+	sts		ADCSRA, r16
 waitforconv:
-	sbic	ADCSRA, ADSC
+	lds		r16, ADCSRA
+	sbrc	r16, 6 ; ADSC
 	breq	waitforconv
 	ret
 
