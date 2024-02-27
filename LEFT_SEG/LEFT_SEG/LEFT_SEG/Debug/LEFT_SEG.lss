@@ -1,0 +1,24 @@
+
+AVRASM ver. 2.2.7  X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm Tue Feb 27 15:06:14 2024
+
+[builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc\m328pdef.inc'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(1): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_BUSS_MANIP.asm'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(2): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER.asm'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(3): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_CONSTANTS.asm'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(4): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm(2): error: .byte  not allowed in .CSEG
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(4): 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm' included form here
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm(3): error: .byte  not allowed in .CSEG
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(4): 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm' included form here
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm(4): error: .byte  not allowed in .CSEG
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(4): 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm' included form here
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm(5): error: .byte  not allowed in .CSEG
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(4): 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm' included form here
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm(6): error: .byte  not allowed in .CSEG
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(4): 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm' included form here
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(5): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_GETTERS.asm'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_GETTERS.asm(1): error: .byte  not allowed in .CSEG
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(5): 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_GETTERS.asm' included form here
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(7): error: .byte  not allowed in .CSEG
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(7): error: seg_input: Unknown instruction or macro
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(7): error: syntax error, unexpected ','
