@@ -5,9 +5,25 @@
 .include "TWI_GETTERS.asm"
 
 .byte 7_seg_input, 1
+.def temp = r16
 
 
 LEFT_SEG:
-	call MAKE_ADDR_SLA_RW
+	call LOAD_SEG_POINTER
+	call LEFT_SEG_LOAD
 	call TWI_SEND
 
+LOAD_SEG_POINTER:
+	ldi XL, LOW(7_seg_input) ;Ladda lägre adress med 7_seg_input
+	ldi XH, HIGH(7_seg_input) ; Ladda högre adress med 7_seg_input
+	ret
+	
+LEFT_SEG_LOAD:
+	ld temp, X ; Ladda r16 med data från Z
+	ret
+MOVE_LEFTSEG_TO_DATA:
+	call GET_DATA
+	ld r17, X
+	
+
+	
