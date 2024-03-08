@@ -16,6 +16,8 @@ LEFT_SEG:
 LOAD_SEG_POINTER:
 	ldi XL, LOW(7_seg_input) ;Ladda lägre adress med 7_seg_input
 	ldi XH, HIGH(7_seg_input) ; Ladda högre adress med 7_seg_input
+	ldi ZL, LOW(SEG_TAB*2)	; Beräkna tabellstart
+	ldi ZH, HIGH(SEG_TAB*2) ; --''--
 	ret
 	
 LEFT_SEG_LOAD:
@@ -24,6 +26,8 @@ LEFT_SEG_LOAD:
 MOVE_LEFTSEG_TO_DATA:
 	call GET_DATA
 	ld r17, X
+
+SEG_TAB:.db $0, $1, $2, $3, $4, $5, $6, $7, $8, $9
 	
 
 	
