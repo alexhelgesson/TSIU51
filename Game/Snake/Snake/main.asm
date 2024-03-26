@@ -1,4 +1,6 @@
 	;constants
+	
+	.include	"SEGMENTDISP_driver_constants.asm"
 
 	;variables
 	.dseg
@@ -8,16 +10,18 @@
 	APPLE_POS:	.byte	8
 
 	.include	"JS_driver_variabels.asm"
+	.include	"SEGMENTDISP_driver_variables.asm"
+
 	;codesegment
 	.cseg
 	.org	$0
-	jmp		START
+	jmp		BEGIN
 	
 	;tables
 
 ;GAMECODE
 
-START:
+BEGIN:
 	ldi		r16, HIGH(RAMEND)
 	out		SPH, r16
 	ldi		r16, LOW(RAMEND)
@@ -25,6 +29,8 @@ START:
 
 	call	HW_INIT
 	call	SW_INIT
+
+	rjmp	TEST
 
 HW_INIT:
 	call	JOY_INIT
@@ -35,6 +41,19 @@ SW_INIT:
 	
 	ret
 
+TEST:
+	
+endtest:
+	;call	READ_JOY_L
+	;lds		r16, JOY_L_V
+	ldi		r16, $A4
+	call	GET_NUMBER_TO_DISPLAY
+	st		X,	r16
+	call	WRITE_TO_7SEG
+	rjmp	endtest
+
 ;code includes
 
 .include	"JS_driver.asm"
+.include	"SEGMENTDISP_driver.asm"
+.include	"a.asm"
