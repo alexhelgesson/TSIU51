@@ -1,3 +1,5 @@
+;JS_driver_variabels.asm needed in main file!
+
 JOY_INIT:
 	;JOY_LEFT vertical är kopplad till PC3(MUX3-0 = 0011), Horizontal till PC2(MUX3-0 = 0010) i ADMUX
 	clr		r16
@@ -7,7 +9,7 @@ JOY_INIT:
 
 	clr		r16
 	;			  ------Vref 5v------	R-adjstd
-	ldi		r16, (0<<REFS1)|(0<<REFS0)|(0<<ADLAR)
+	ldi		r16, (0<<REFS1)|(1<<REFS0)|(0<<ADLAR)
 	sts		ADMUX, r16
 
 	ret

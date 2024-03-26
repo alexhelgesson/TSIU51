@@ -12,6 +12,7 @@
   <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc\m328pdef.inc</FILE>
   <FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver_constants.asm</FILE>
   <FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER_CONSTANTS.asm</FILE>
+  <FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver_constants.asm</FILE>
   <FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver_variabels.asm</FILE>
   <FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver_variables.asm</FILE>
   <FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER_VARIABLES.asm</FILE>
@@ -20,7 +21,7 @@
   <FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_BUSS_MANIP.asm</FILE>
   <FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER.asm</FILE>
   <FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_GETTERS.asm</FILE>
-  <FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\a.asm</FILE>
+  <FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE>
  </INCLUDED_FILES>
  <OBJECT_FILES>
   <FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\Debug\Snake.obj</FILE>
@@ -33,8 +34,8 @@
   <FILE>Snake.lss</FILE>
  </OUTPUT_FILES>
  <LABELS>
-  <SNAKE_POS><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>9</LINE></SNAKE_POS>
-  <APPLE_POS><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>10</LINE></APPLE_POS>
+  <SNAKE_POS><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>10</LINE></SNAKE_POS>
+  <APPLE_POS><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>11</LINE></APPLE_POS>
   <JOY_L_V><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver_variabels.asm</FILE><LINE>1</LINE></JOY_L_V>
   <JOY_L_H><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver_variabels.asm</FILE><LINE>2</LINE></JOY_L_H>
   <DATA><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER_VARIABLES.asm</FILE><LINE>2</LINE></DATA>
@@ -47,19 +48,20 @@
   <SEG_INPUT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver_variables.asm</FILE><LINE>4</LINE></SEG_INPUT>
   <LEFT_VALUE><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver_variables.asm</FILE><LINE>5</LINE></LEFT_VALUE>
   <RIGHT_VALUE><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver_variables.asm</FILE><LINE>6</LINE></RIGHT_VALUE>
-  <BEGIN><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>24</LINE></BEGIN>
-  <HW_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>35</LINE></HW_INIT>
-  <SW_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>40</LINE></SW_INIT>
-  <TEST><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>44</LINE></TEST>
-  <JOY_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>1</LINE></JOY_INIT>
-  <endtest><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>46</LINE></endtest>
+  <BEGIN><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>25</LINE></BEGIN>
+  <HW_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>36</LINE></HW_INIT>
+  <SW_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>42</LINE></SW_INIT>
+  <TEST><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>46</LINE></TEST>
+  <JOY_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>3</LINE></JOY_INIT>
+  <SPEAKER_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>27</LINE></SPEAKER_INIT>
+  <endtest><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>48</LINE></endtest>
+  <READ_JOY_L><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>17</LINE></READ_JOY_L>
+  <GET_JOY_L_V><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>50</LINE></GET_JOY_L_V>
   <GET_NUMBER_TO_DISPLAY><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>32</LINE></GET_NUMBER_TO_DISPLAY>
   <WRITE_TO_7SEG><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>5</LINE></WRITE_TO_7SEG>
-  <READ_JOY_L><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>15</LINE></READ_JOY_L>
-  <START_ADC><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>38</LINE></START_ADC>
-  <GET_JOY_L_H><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>53</LINE></GET_JOY_L_H>
-  <GET_JOY_L_V><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>48</LINE></GET_JOY_L_V>
-  <waitforconv><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>42</LINE></waitforconv>
+  <START_ADC><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>40</LINE></START_ADC>
+  <GET_JOY_L_H><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>55</LINE></GET_JOY_L_H>
+  <waitforconv><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>44</LINE></waitforconv>
   <SEG_TAB><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>2</LINE></SEG_TAB>
   <GET_LEFT_BYTE><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>14</LINE></GET_LEFT_BYTE>
   <GET_RIGHT_BYTE><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>25</LINE></GET_RIGHT_BYTE>
@@ -98,5 +100,11 @@
   <send_cont><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER.asm</FILE><LINE>95</LINE></send_cont>
   <wait_oloop><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER.asm</FILE><LINE>107</LINE></wait_oloop>
   <wait_iloop><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER.asm</FILE><LINE>109</LINE></wait_iloop>
+  <SOUND><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>1</LINE></SOUND>
+  <SOUND_LOOP><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>3</LINE></SOUND_LOOP>
+  <SOUND_CYCLE><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>9</LINE></SOUND_CYCLE>
+  <SOUND_DELAY><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>16</LINE></SOUND_DELAY>
+  <sound_delay_outer><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>18</LINE></sound_delay_outer>
+  <sound_delay_inner><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>20</LINE></sound_delay_inner>
  </LABELS>
 </ASSEMBLER_INFO>

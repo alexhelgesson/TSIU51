@@ -66,9 +66,6 @@
     </ToolchainSettings>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="a.asm">
-      <SubType>Code</SubType>
-    </Compile>
     <Compile Include="JS_driver.asm">
       <SubType>Code</SubType>
     </Compile>
@@ -85,6 +82,12 @@
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="SEGMENTDISP_driver_variables.asm">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SPEAKER_driver.asm">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="SPEAKER_driver_constants.asm">
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="TWI_BUSS_MANIP.asm">

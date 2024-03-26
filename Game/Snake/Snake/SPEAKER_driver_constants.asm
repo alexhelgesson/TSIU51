@@ -1,0 +1,1 @@
+.equ	SOUND_INTERVALL = 50

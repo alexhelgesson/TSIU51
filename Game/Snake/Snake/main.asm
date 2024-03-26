@@ -1,6 +1,7 @@
 	;constants
 	
 	.include	"SEGMENTDISP_driver_constants.asm"
+	.include	"SPEAKER_driver_constants.asm"
 
 	;variables
 	.dseg
@@ -34,6 +35,7 @@ BEGIN:
 
 HW_INIT:
 	call	JOY_INIT
+	call	SPEAKER_INIT
 
 	ret
 
@@ -42,11 +44,11 @@ SW_INIT:
 	ret
 
 TEST:
-	
+	call	SOUND
 endtest:
-	;call	READ_JOY_L
-	;lds		r16, JOY_L_V
-	ldi		r16, $A4
+	call	READ_JOY_L
+	call	GET_JOY_L_V
+	ld		r16, X
 	call	GET_NUMBER_TO_DISPLAY
 	st		X,	r16
 	call	WRITE_TO_7SEG
@@ -56,4 +58,4 @@ endtest:
 
 .include	"JS_driver.asm"
 .include	"SEGMENTDISP_driver.asm"
-.include	"a.asm"
+.include	"SPEAKER_driver.asm"
