@@ -1,7 +1,6 @@
 
 .include "TWI_DRIVER_CONSTANTS.asm"
 .def temp = r16
-.equ count = 0
 
 
 
@@ -41,7 +40,7 @@ HW_INIT:
 
 TESTER:
 	call	GET_NUMBER_TO_DISPLAY
-	ldi		r16, $6F
+	ldi		r16, $3F
 	st		X, r16
 	call	WRITE_TO_7SEG
 end:
@@ -71,7 +70,7 @@ GET_LEFT_BYTE:
 
 GET_RIGHT_BYTE:
 	lds		r20, NUMBER_TO_DISPLAY
-	andi	r20, $0F
+	andi	r20, $F0
 	call	GET_RIGHT_VALUE
 	st		X, r20
 	ret
@@ -114,19 +113,12 @@ LEFT_SEG:
 	call	TWI_SEND
 	ret
 
-GET_NUMBER:
-	call	GET_DATA
-	lds		r16, NUMBER_TO_DISPLAY
-	st		X, r16
-	ret
-
 
 LOAD_SEG_POINTER:
 	ldi		ZL, LOW(SEG_TAB*2)
 	ldi		ZH, HIGH(SEG_TAB*2) 
 	ret
 	
-
 DECODE:
 	lds		r22, left_value
 	call	LOAD_SEG_POINTER
@@ -138,7 +130,6 @@ decodefirst:
 	ld		r16, z
 	st		x, r16 
 	lds		r22, right_value
-	call	LOAD_SEG_POINTER
 decodesecond:
 	adiw	ZL, 1
 	dec		r22

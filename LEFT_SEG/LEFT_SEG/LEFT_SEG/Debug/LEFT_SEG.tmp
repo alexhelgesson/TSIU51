@@ -33,13 +33,13 @@
   <SLA_W><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm</FILE><LINE>5</LINE></SLA_W>
   <INFO><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm</FILE><LINE>6</LINE></INFO>
   <SWITCH_STATE><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm</FILE><LINE>7</LINE></SWITCH_STATE>
-  <NUMBER_TO_DISPLAY><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>13</LINE></NUMBER_TO_DISPLAY>
-  <seg_input><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>14</LINE></seg_input>
-  <left_value><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>15</LINE></left_value>
-  <right_value><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>16</LINE></right_value>
-  <HW_INIT><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>28</LINE></HW_INIT>
-  <SEG_TAB><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>25</LINE></SEG_TAB>
-  <TESTER><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>42</LINE></TESTER>
+  <NUMBER_TO_DISPLAY><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>12</LINE></NUMBER_TO_DISPLAY>
+  <seg_input><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>13</LINE></seg_input>
+  <left_value><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>14</LINE></left_value>
+  <right_value><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>15</LINE></right_value>
+  <HW_INIT><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>27</LINE></HW_INIT>
+  <SEG_TAB><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>24</LINE></SEG_TAB>
+  <TESTER><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>41</LINE></TESTER>
   <START><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_BUSS_MANIP.asm</FILE><LINE>1</LINE></START>
   <WAIT><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER.asm</FILE><LINE>102</LINE></WAIT>
   <STOP><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_BUSS_MANIP.asm</FILE><LINE>8</LINE></STOP>
@@ -69,19 +69,18 @@
   <send_cont><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER.asm</FILE><LINE>95</LINE></send_cont>
   <wait_oloop><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER.asm</FILE><LINE>107</LINE></wait_oloop>
   <wait_iloop><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER.asm</FILE><LINE>109</LINE></wait_iloop>
-  <GET_NUMBER_TO_DISPLAY><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>79</LINE></GET_NUMBER_TO_DISPLAY>
-  <WRITE_TO_7SEG><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>52</LINE></WRITE_TO_7SEG>
-  <end><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>47</LINE></end>
-  <GET_LEFT_BYTE><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>61</LINE></GET_LEFT_BYTE>
-  <GET_RIGHT_BYTE><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>72</LINE></GET_RIGHT_BYTE>
-  <DECODE><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>130</LINE></DECODE>
-  <RIGHT_SEG><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>95</LINE></RIGHT_SEG>
-  <LEFT_SEG><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>106</LINE></LEFT_SEG>
-  <GET_LEFT_VALUE><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>84</LINE></GET_LEFT_VALUE>
-  <GET_RIGHT_VALUE><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>89</LINE></GET_RIGHT_VALUE>
-  <GET_NUMBER><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>117</LINE></GET_NUMBER>
-  <LOAD_SEG_POINTER><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>124</LINE></LOAD_SEG_POINTER>
-  <decodefirst><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>133</LINE></decodefirst>
-  <decodesecond><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>142</LINE></decodesecond>
+  <GET_NUMBER_TO_DISPLAY><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>78</LINE></GET_NUMBER_TO_DISPLAY>
+  <WRITE_TO_7SEG><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>51</LINE></WRITE_TO_7SEG>
+  <end><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>46</LINE></end>
+  <GET_LEFT_BYTE><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>60</LINE></GET_LEFT_BYTE>
+  <GET_RIGHT_BYTE><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>71</LINE></GET_RIGHT_BYTE>
+  <DECODE><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>122</LINE></DECODE>
+  <RIGHT_SEG><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>94</LINE></RIGHT_SEG>
+  <LEFT_SEG><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>105</LINE></LEFT_SEG>
+  <GET_LEFT_VALUE><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>83</LINE></GET_LEFT_VALUE>
+  <GET_RIGHT_VALUE><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>88</LINE></GET_RIGHT_VALUE>
+  <LOAD_SEG_POINTER><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>117</LINE></LOAD_SEG_POINTER>
+  <decodefirst><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>125</LINE></decodefirst>
+  <decodesecond><FILE>X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm</FILE><LINE>133</LINE></decodesecond>
  </LABELS>
 </ASSEMBLER_INFO>

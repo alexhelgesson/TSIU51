@@ -1,18 +1,18 @@
 
-AVRASM ver. 2.2.7  X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm Mon Mar 25 18:08:03 2024
+AVRASM ver. 2.2.7  X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm Tue Mar 26 11:46:09 2024
 
 [builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc\m328pdef.inc'
 X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(2): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_CONSTANTS.asm'
-X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(10): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm'
-X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(37): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_BUSS_MANIP.asm'
-X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(38): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER.asm'
-X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(39): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_GETTERS.asm'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(9): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(36): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_BUSS_MANIP.asm'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(37): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER.asm'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(38): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_GETTERS.asm'
 [builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc\m328pdef.inc'
 X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(2): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_CONSTANTS.asm'
-X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(10): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm'
-X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(37): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_BUSS_MANIP.asm'
-X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(38): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER.asm'
-X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(39): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_GETTERS.asm'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(9): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER_VARIABLES.asm'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(36): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_BUSS_MANIP.asm'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(37): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_DRIVER.asm'
+X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(38): Including file 'X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\TWI_GETTERS.asm'
                                  
                                  
                                  
@@ -1002,7 +1002,6 @@ X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(39): Including fi
                                  	.equ	TIME		= $0A	;twi speed, CAN PROB. BE LOWER!!!!, also should be renamed for clarity and compatability
                                  	.equ	LEFT_SEG_ADR = $24
                                  .def temp = r16
-                                 .equ count = 0
                                  
                                  
                                  
@@ -1243,7 +1242,7 @@ X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(39): Including fi
                                  
                                  TESTER:
 0000b9 940e 00dd                 	call	GET_NUMBER_TO_DISPLAY
-0000bb e60f                      	ldi		r16, $6F
+0000bb e30f                      	ldi		r16, $3F
 0000bc 930c                      	st		X, r16
 0000bd 940e 00c0                 	call	WRITE_TO_7SEG
                                  end:
@@ -1254,7 +1253,7 @@ X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(39): Including fi
                                  WRITE_TO_7SEG:
 0000c0 940e 00cb                 	call	GET_LEFT_BYTE
 0000c2 940e 00d6                 	call	GET_RIGHT_BYTE
-0000c4 940e 010b                 	call	DECODE
+0000c4 940e 0105                 	call	DECODE
 0000c6 940e 00e6                 	call	RIGHT_SEG
 0000c8 940e 00f4                 	call	LEFT_SEG
 0000ca 9508                      	ret
@@ -1273,7 +1272,7 @@ X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(39): Including fi
                                  
                                  GET_RIGHT_BYTE:
 0000d6 9140 0106                 	lds		r20, NUMBER_TO_DISPLAY
-0000d8 704f                      	andi	r20, $0F
+0000d8 7f40                      	andi	r20, $F0
 0000d9 940e 00e3                 	call	GET_RIGHT_VALUE
 0000db 934c                      	st		X, r20
 0000dc 9508                      	ret
@@ -1316,39 +1315,31 @@ X:\Desktop\mikrodator\proj\LEFT_SEG\LEFT_SEG\LEFT_SEG\main.asm(39): Including fi
 0000ff 940e 006a                 	call	TWI_SEND
 000101 9508                      	ret
                                  
-                                 GET_NUMBER:
-000102 940e 00b3                 	call	GET_DATA
-000104 9100 0106                 	lds		r16, NUMBER_TO_DISPLAY
-000106 930c                      	st		X, r16
-000107 9508                      	ret
-                                 
                                  
                                  LOAD_SEG_POINTER:
-000108 e0e4                      	ldi		ZL, LOW(SEG_TAB*2)
-000109 e0f0                      	ldi		ZH, HIGH(SEG_TAB*2) 
-00010a 9508                      	ret
+000102 e0e4                      	ldi		ZL, LOW(SEG_TAB*2)
+000103 e0f0                      	ldi		ZH, HIGH(SEG_TAB*2) 
+000104 9508                      	ret
                                  	
-                                 
                                  DECODE:
-00010b 9160 0108                 	lds		r22, left_value
-00010d 940e 0108                 	call	LOAD_SEG_POINTER
+000105 9160 0108                 	lds		r22, left_value
+000107 940e 0102                 	call	LOAD_SEG_POINTER
                                  decodefirst:
-00010f 9631                      	adiw	ZL, 1
-000110 956a                      	dec		r22
-000111 f7e9                      	brne	decodefirst
-000112 940e 00e0                 	call	GET_LEFT_VALUE
-000114 8100                      	ld		r16, z
-000115 930c                      	st		x, r16 
-000116 9160 0109                 	lds		r22, right_value
-000118 940e 0108                 	call	LOAD_SEG_POINTER
+000109 9631                      	adiw	ZL, 1
+00010a 956a                      	dec		r22
+00010b f7e9                      	brne	decodefirst
+00010c 940e 00e0                 	call	GET_LEFT_VALUE
+00010e 8100                      	ld		r16, z
+00010f 930c                      	st		x, r16 
+000110 9160 0109                 	lds		r22, right_value
                                  decodesecond:
-00011a 9631                      	adiw	ZL, 1
-00011b 956a                      	dec		r22
-00011c f7e9                      	brne	decodesecond
-00011d 940e 00e3                 	call	GET_RIGHT_VALUE
-00011f 8100                      	ld		r16, z
-000120 930c                      	st		x, r16 
-000121 9508                      	ret
+000112 9631                      	adiw	ZL, 1
+000113 956a                      	dec		r22
+000114 f7e9                      	brne	decodesecond
+000115 940e 00e3                 	call	GET_RIGHT_VALUE
+000117 8100                      	ld		r16, z
+000118 930c                      	st		x, r16 
+000119 9508                      	ret
                                  	
                                  
                                  
@@ -1371,9 +1362,9 @@ counted separately from r26..r31 here.
 .dseg memory usage only counts static data declared with .byte
 
 "ATmega328P" register use summary:
-x  :  21 y  :   0 z  :   2 r0 :   0 r1 :   0 r2 :   0 r3 :   0 r4 :   0 
+x  :  20 y  :   0 z  :   2 r0 :   0 r1 :   0 r2 :   0 r3 :   0 r4 :   0 
 r5 :   0 r6 :   0 r7 :   0 r8 :   0 r9 :   0 r10:   0 r11:   0 r12:   0 
-r13:   0 r14:   0 r15:   0 r16:  30 r17:  13 r18:   8 r19:   0 r20:  10 
+r13:   0 r14:   0 r15:   0 r16:  28 r17:  13 r18:   8 r19:   0 r20:  10 
 r21:   0 r22:   4 r23:   0 r24:   0 r25:   0 r26:   9 r27:   9 r28:   0 
 r29:   0 r30:   3 r31:   1 
 Registers used: 11 out of 35 (31.4%)
@@ -1384,26 +1375,26 @@ andi  :   2 asr   :   0 bclr  :   0 bld   :   1 brbc  :   0 brbs  :   0
 brcc  :   1 brcs  :   0 break :   0 breq  :   1 brge  :   0 brhc  :   0 
 brhs  :   0 brid  :   0 brie  :   0 brlo  :   0 brlt  :   0 brmi  :   0 
 brne  :   5 brpl  :   0 brsh  :   0 brtc  :   0 brts  :   0 brvc  :   0 
-brvs  :   0 bset  :   0 bst   :   1 call  :  64 cbi   :   6 cbr   :   0 
+brvs  :   0 bset  :   0 bst   :   1 call  :  62 cbi   :   6 cbr   :   0 
 clc   :   0 clh   :   0 cli   :   0 cln   :   0 clr   :   1 cls   :   0 
 clt   :   0 clv   :   0 clz   :   0 com   :   0 cp    :   0 cpc   :   0 
 cpi   :   0 cpse  :   0 dec   :   6 eor   :   0 fmul  :   0 fmuls :   0 
 fmulsu:   0 icall :   0 ijmp  :   0 in    :   1 inc   :   0 jmp   :   3 
-ld    :   7 ldd   :   0 ldi   :  29 lds   :   7 lpm   :   0 lsl   :   3 
+ld    :   7 ldd   :   0 ldi   :  29 lds   :   6 lpm   :   0 lsl   :   3 
 lsr   :   4 mov   :   0 movw  :   0 mul   :   0 muls  :   0 mulsu :   0 
 neg   :   0 nop   :   0 or    :   0 ori   :   1 out   :   2 pop   :   2 
-push  :   2 rcall :   0 ret   :  32 reti  :   0 rjmp  :   2 rol   :   0 
+push  :   2 rcall :   0 ret   :  31 reti  :   0 rjmp  :   2 rol   :   0 
 ror   :   0 sbc   :   0 sbci  :   0 sbi   :   7 sbic  :   0 sbis  :   0 
 sbiw  :   0 sbr   :   0 sbrc  :   0 sbrs  :   0 sec   :   0 seh   :   0 
 sei   :   0 sen   :   0 ser   :   0 ses   :   0 set   :   0 sev   :   0 
-sez   :   0 sleep :   0 spm   :   0 st    :  16 std   :   0 sts   :   0 
+sez   :   0 sleep :   0 spm   :   0 st    :  15 std   :   0 sts   :   0 
 sub   :   0 subi  :   0 swap  :   0 tst   :   0 wdr   :   0 
 Instructions used: 26 out of 113 (23.0%)
 
 "ATmega328P" memory use summary [bytes]:
 Segment   Begin    End      Code   Data   Used    Size   Use%
 ---------------------------------------------------------------
-[.cseg] 0x000000 0x000244    564     16    580   32768   1.8%
+[.cseg] 0x000000 0x000234    548     16    564   32768   1.7%
 [.dseg] 0x000100 0x00010a      0     10     10    2048   0.5%
 [.eseg] 0x000000 0x000000      0      0      0    1024   0.0%
 
