@@ -1,4 +1,6 @@
 
+
+HW_INIT:
 	.equ	SOUND_INTERVALL = 50
 	ldi			r16, HIGH(RAMEND)	;Initierar stacken
 	out			SPH, r16
@@ -16,18 +18,18 @@ END:
 	rcall END
 
 SOUND:
-	ldi r20, 3*N
+	ldi r20, SOUND_INTERVALL*2
 SOUND_LOOP:
-	call CYCLE
+	call SOUND_CYCLE
 	dec r20
 	brne SOUND_LOOP
 	ret
 
 SOUND_CYCLE:
 	sbi PORTB, 1
-	call DELAY
+	call SOUND_DELAY
 	cbi PORTB, 1
-	call DELAY
+	call SOUND_DELAY
 	ret
 
 SOUND_DELAY:

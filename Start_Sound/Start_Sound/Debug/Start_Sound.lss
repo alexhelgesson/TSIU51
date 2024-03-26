@@ -1,5 +1,5 @@
 
-AVRASM ver. 2.2.7  X:\kurser\TSIU51\project\proj\Start_Sound\Start_Sound\main.asm Tue Feb 27 13:17:34 2024
+AVRASM ver. 2.2.7  X:\Desktop\mikrodator\proj\Start_Sound\Start_Sound\main.asm Tue Mar 26 16:23:17 2024
 
 [builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc\m328pdef.inc'
 [builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc\m328pdef.inc'
@@ -985,7 +985,9 @@ AVRASM ver. 2.2.7  X:\kurser\TSIU51\project\proj\Start_Sound\Start_Sound\main.as
                                  
                                  ; ***** END OF FILE ******************************************************
                                  
-                                 	.equ N = 50
+                                 
+                                 HW_INIT:
+                                 	.equ	SOUND_INTERVALL = 50
 000000 e008                      	ldi			r16, HIGH(RAMEND)	;Initierar stacken
 000001 bf0e                      	out			SPH, r16
 000002 ef0f                      	ldi			r16, LOW(RAMEND)
@@ -993,7 +995,7 @@ AVRASM ver. 2.2.7  X:\kurser\TSIU51\project\proj\Start_Sound\Start_Sound\main.as
                                  	
                                  
                                  MAIN:
-000004 940e 0020                 	call HW_INIT
+000004 940e 0000                 	call HW_INIT
 000006 940e 000c                 	call SOUND
 000008 2700                      	clr r16
 000009 940e 000b                 	call END
@@ -1002,32 +1004,32 @@ AVRASM ver. 2.2.7  X:\kurser\TSIU51\project\proj\Start_Sound\Start_Sound\main.as
 00000b dfff                      	rcall END
                                  
                                  SOUND:
-00000c e946                      	ldi r20, 3*N
+00000c e644                      	ldi r20, SOUND_INTERVALL*2
                                  SOUND_LOOP:
-00000d 940e 0012                 	call CYCLE
+00000d 940e 0012                 	call SOUND_CYCLE
 00000f 954a                      	dec r20
 000010 f7e1                      	brne SOUND_LOOP
 000011 9508                      	ret
                                  
-                                 CYCLE:
+                                 SOUND_CYCLE:
 000012 9a29                      	sbi PORTB, 1
-000013 940e 0019                 	call DELAY
+000013 940e 0019                 	call SOUND_DELAY
 000015 9829                      	cbi PORTB, 1
-000016 940e 0019                 	call DELAY
+000016 940e 0019                 	call SOUND_DELAY
 000018 9508                      	ret
                                  
-                                 DELAY:
-000019 e332                      	ldi r19, N
-                                 DELAY_OUTER:
-00001a e654                      	ldi r21, 2*N
-                                 DELAY_INNER:
+                                 SOUND_DELAY:
+000019 e332                      	ldi r19, SOUND_INTERVALL
+                                 sound_delay_outer:
+00001a e654                      	ldi r21, 2*SOUND_INTERVALL
+                                 sound_delay_inner:
 00001b 955a                      	dec r21
-00001c f7f1                      	brne DELAY_INNER
+00001c f7f1                      	brne sound_delay_inner
 00001d 953a                      	dec r19
-00001e f7d9                      	brne DELAY_OUTER
+00001e f7d9                      	brne sound_delay_outer
 00001f 9508                      	ret
                                  
-                                 HW_INIT:
+                                 SPEAKER_INIT:
 000020 ef0f                      	ldi r16, $FF
 000021 b904                      	out DDRB, r16
 000022 9508                      	ret
