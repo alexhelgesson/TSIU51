@@ -1,30 +1,48 @@
-	;constants
-	.equ	right	=	0
-	.equ	down	=	1
-	.equ	left	=	2
-	.equ	up		=	3
+;constants
+	.equ	right		=	0
+	.equ	down		=	1
+	.equ	left		=	2
+	.equ	up			=	3
+	.equ	SNAKEBODY	=	$0500
+	;pointers
+	.def	TAILL		=	r22
+	.def	TAILH		=	r23
+	.def	HEADL		=	r24
+	.def	HEADH		=	r25
+
+
 
 	.include	"SEGMENTDISP_driver_constants.asm"
 	.include	"SPEAKER_driver_constants.asm"
 	.include	"DAMX_driver_constants.asm"
 
-	;variables
+;macros
+	.macro		ldihead
+		ldi		HEADL, LOW(@0)
+		ldi		HEADH, HIGH(@0)
+	.endmacro
+
+	.macro		lditail
+		ldi		TAILL, LOW(@0)
+		ldi		TAILH, HIGH(@0)
+	.endmacro
+
+
+
+;variables
 	.dseg
 	.org	SRAM_START
-
-	SNAKE_HEAD_X:	.byte	1	;Represents head of snake
-	SNAKE_HEAD_Y:	.byte	1	;----------||------------
-	SNAKE_TAIL_X:	.byte	1	;Represents tail of snake
-	SNAKE_TAIL_Y:	.byte	1	;----------||------------
-	SNAKE:			.byte   8	;Represents of snake on the map
 	SNAKE_DIR:		.byte	1	;0=right, 1=down, 2=left, 3=up
 	APPLE_POS:		.byte	8	;Apple pos on map
+
+	.org	SNAKEBODY
+	SNAKE:			.byte	128
 
 	.include	"JS_driver_variabels.asm"
 	.include	"SEGMENTDISP_driver_variables.asm"
 	.include	"DAMX_driver_variabels.asm"
 
-	;codesegment
+;codesegment
 	.cseg
 	.org	$0
 	jmp		BEGIN
@@ -52,24 +70,13 @@ HW_INIT:
 	ret
 
 SW_INIT:
+	ldihead	SNAKEBODY + 2
+	lditail	SNAKEBODY
 	call	SOFT_START
 	ret
 
 SOFT_START:
-	call	GET_SNAKE
-	adiw	XL, 3
-	ldi		r16, $70
-	st		X, r16
-	call	GET_APPLE_POS
-	adiw	XL, 3
-	ldi		r16, $02
-	st		X, r16
-	ldi		r16, 3
-	sts		SNAKE_HEAD_X, r16
-	sts		SNAKE_HEAD_Y, r16
-	sts		SNAKE_TAIL_Y, r16
-	ldi		r16, 1
-	sts		SNAKE_TAIL_X, r16
+
 	ret	
 
 TEST:
@@ -77,7 +84,7 @@ TEST:
 	ldi		r16, $01
 	sts		DISP_B, r16
 	ldi		r16, $02
-	sts		DISP_B+3, r16
+	sts		DISP_B + 3, r16
 	ldi		r16, $80
 	sts		DISP_B + 6, r16
 	ldi		r16, $01
