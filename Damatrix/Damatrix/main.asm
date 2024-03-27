@@ -27,6 +27,10 @@ MAIN:
 	call	CLEAR_VMEM
 	ldi r16, $01
 	sts DISP_B, r16
+	ldi	r16, $02
+	sts	DISP_B+3, r16
+	ldi	r16, $80
+	sts	DISP_B + 6, r16
 	ldi r16, $01
 	sts DISP_R + 3, r16
 	ldi r16, $01
@@ -88,6 +92,7 @@ GET_DISP_G:
 
 LSL_LOOP:
 	mov r18, r16
+
 inner_lsl_loop:
 	lsl r17
 	dec r18

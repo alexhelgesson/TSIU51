@@ -66,6 +66,18 @@
     </ToolchainSettings>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="DAMX_driver.asm">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DAMX_driver_constants.asm">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DAMX_driver_variabels.asm">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="GETTERS.asm">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="JS_driver.asm">
       <SubType>Code</SubType>
     </Compile>

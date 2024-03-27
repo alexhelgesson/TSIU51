@@ -1,5 +1,5 @@
 
-AVRASM ver. 2.2.7  \\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm Wed Mar 27 11:28:32 2024
+AVRASM ver. 2.2.7  \\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm Wed Mar 27 11:48:26 2024
 
 [builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc\m328pdef.inc'
 [builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc\m328pdef.inc'
@@ -1008,107 +1008,112 @@ AVRASM ver. 2.2.7  \\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Da
 000003 bf0e                      	out SPH, r16
 000004 ef0f                      	ldi r16, LOW(RAMEND)
 000005 bf0d                      	out SPL, r16
-000006 940e 0075                 	call SPI_MASTERINIT
+000006 940e 007b                 	call SPI_MASTERINIT
                                  MAIN:
-000008 940e 005c                 	call	CLEAR_VMEM
+000008 940e 0062                 	call	CLEAR_VMEM
 00000a e001                      	ldi r16, $01
 00000b 9300 0100                 	sts DISP_B, r16
-00000d e001                      	ldi r16, $01
-00000e 9300 010b                 	sts DISP_R + 3, r16
-000010 e001                      	ldi r16, $01
-000011 9300 0114                 	sts DISP_G + 4, r16
+00000d e002                      	ldi	r16, $02
+00000e 9300 0103                 	sts	DISP_B+3, r16
+000010 e800                      	ldi	r16, $80
+000011 9300 0106                 	sts	DISP_B + 6, r16
+000013 e001                      	ldi r16, $01
+000014 9300 010b                 	sts DISP_R + 3, r16
+000016 e001                      	ldi r16, $01
+000017 9300 0114                 	sts DISP_G + 4, r16
                                  
-000013 940e 0016                 	call DISPLAY_DAMX
+000019 940e 001c                 	call DISPLAY_DAMX
                                  	//call	CLR_DAMX
                                  ;	ldi r16, 0xFF
                                  ;	call DELAY
                                  nain:
-000015 cff2                      	rjmp MAIN	
+00001b cfec                      	rjmp MAIN	
                                  
                                  
                                  DISPLAY_DAMX:
-000016 940e 0046                 	call CLR_DAMX
-000018 e001                      	ldi r16, 1
-000019 940e 0038                 	call GET_DISP_B
-00001b 940e 003b                 	call GET_DISP_R
-00001d 940e 003e                 	call GET_DISP_G
+00001c 940e 004c                 	call CLR_DAMX
+00001e e001                      	ldi r16, 1
+00001f 940e 003e                 	call GET_DISP_B
+000021 940e 0041                 	call GET_DISP_R
+000023 940e 0044                 	call GET_DISP_G
                                  dd_loop:
-00001f 940e 0046                 	call CLR_DAMX
-000021 2f20                      	mov r18, r16
-000022 952a                      	dec r18
+000025 940e 004c                 	call CLR_DAMX
+000027 2f20                      	mov r18, r16
+000028 952a                      	dec r18
                                  
-000023 911d                      	ld r17, X+ ; BLÅ
-000024 940e 007a                 	call SPI_SEND
+000029 911d                      	ld r17, X+ ; BLÅ
+00002a 940e 0080                 	call SPI_SEND
                                  	
-000026 9119                      	ld r17, Y+ ;RÖD
-000027 940e 007a                 	call SPI_SEND
+00002c 9119                      	ld r17, Y+ ;RÖD
+00002d 940e 0080                 	call SPI_SEND
                                  	
-000029 9111                      	ld r17, Z+ ;GRÖN
-00002a 940e 007a                 	call SPI_SEND
+00002f 9111                      	ld r17, Z+ ;GRÖN
+000030 940e 0080                 	call SPI_SEND
                                  
-00002c e011                      	ldi r17, 1
-00002d 940e 0041                 	call LSL_LOOP
-00002f 9510                      	com r17
-000030 940e 007a                 	call SPI_SEND
-000032 940e 0057                 	call CLEAR_LATCH
-000034 9503                      	inc r16
-000035 3009                      	cpi r16, 9
-000036 f741                      	brne dd_loop
-000037 9508                      	ret
-                                 
-                                 GET_DISP_B:
-000038 e0a0                      	ldi XL, LOW(DISP_B)
-000039 e0b1                      	ldi XH, HIGH(DISP_B)
-00003a 9508                      	ret
-                                 
-                                 GET_DISP_R:
-00003b e0c8                      	ldi YL, LOW(DISP_R)
-00003c e0d1                      	ldi YH, HIGH(DISP_R)
+000032 e011                      	ldi r17, 1
+000033 940e 0047                 	call LSL_LOOP
+000035 9510                      	com r17
+000036 940e 0080                 	call SPI_SEND
+000038 940e 005d                 	call CLEAR_LATCH
+00003a 9503                      	inc r16
+00003b 3009                      	cpi r16, 9
+00003c f741                      	brne dd_loop
 00003d 9508                      	ret
                                  
-                                 GET_DISP_G:
-00003e e1e0                      	ldi ZL, LOW(DISP_G)
-00003f e0f1                      	ldi ZH, HIGH(DISP_G)
+                                 GET_DISP_B:
+00003e e0a0                      	ldi XL, LOW(DISP_B)
+00003f e0b1                      	ldi XH, HIGH(DISP_B)
 000040 9508                      	ret
+                                 
+                                 GET_DISP_R:
+000041 e0c8                      	ldi YL, LOW(DISP_R)
+000042 e0d1                      	ldi YH, HIGH(DISP_R)
+000043 9508                      	ret
+                                 
+                                 GET_DISP_G:
+000044 e1e0                      	ldi ZL, LOW(DISP_G)
+000045 e0f1                      	ldi ZH, HIGH(DISP_G)
+000046 9508                      	ret
                                  
                                  
                                  LSL_LOOP:
-000041 2f20                      	mov r18, r16
+000047 2f20                      	mov r18, r16
+                                 
                                  inner_lsl_loop:
-000042 0f11                      	lsl r17
-000043 952a                      	dec r18
-000044 f7e9                      	brne inner_lsl_loop
-000045 9508                      	ret
+000048 0f11                      	lsl r17
+000049 952a                      	dec r18
+00004a f7e9                      	brne inner_lsl_loop
+00004b 9508                      	ret
                                  
                                  CLR_DAMX:
-000046 e010                      	ldi r17, 0x00  
-000047 940e 007a                 	call SPI_SEND
-000049 e010                      	ldi r17, 0b00  
-00004a 940e 007a                 	call SPI_SEND
-00004c e010                      	ldi r17, 0b00
-00004d 940e 007a                 	call SPI_SEND
-00004f ef1f                      	ldi r17, 0xff   
-000050 940e 007a                 	call SPI_SEND
-000052 940e 007b                 	call WAIT_SEND
-000054 940e 0057                 	call CLEAR_LATCH
-000056 9508                      	ret
+00004c e010                      	ldi r17, 0x00  
+00004d 940e 0080                 	call SPI_SEND
+00004f e010                      	ldi r17, 0b00  
+000050 940e 0080                 	call SPI_SEND
+000052 e010                      	ldi r17, 0b00
+000053 940e 0080                 	call SPI_SEND
+000055 ef1f                      	ldi r17, 0xff   
+000056 940e 0080                 	call SPI_SEND
+000058 940e 0081                 	call WAIT_SEND
+00005a 940e 005d                 	call CLEAR_LATCH
+00005c 9508                      	ret
                                  	
                                  CLEAR_LATCH:
-000057 9a2a                      	sbi PORTB, 2
-000058 982a                      	cbi PORTB, 2
-000059 940e 007b                 	call WAIT_SEND
-00005b 9508                      	ret
+00005d 9a2a                      	sbi PORTB, 2
+00005e 982a                      	cbi PORTB, 2
+00005f 940e 0081                 	call WAIT_SEND
+000061 9508                      	ret
                                  
                                  CLEAR_VMEM:
-00005c e0b1                      	ldi	XH, HIGH(DISP_B)
-00005d e0a0                      	ldi	XL, LOW(DISP_B)
-00005e e109                      	ldi		r16, 25
-00005f 2711                      	clr		r17
+000062 e0b1                      	ldi	XH, HIGH(DISP_B)
+000063 e0a0                      	ldi	XL, LOW(DISP_B)
+000064 e109                      	ldi		r16, 25
+000065 2711                      	clr		r17
                                  inner:
-000060 931d                      	st		X+, r17
-000061 950a                      	dec		r16
-000062 f7e9                      	brne	inner
-000063 9508                      	ret
+000066 931d                      	st		X+, r17
+000067 950a                      	dec		r16
+000068 f7e9                      	brne	inner
+000069 9508                      	ret
                                  
                                  
                                  DISPLAY_PLAYER:
@@ -1127,39 +1132,39 @@ AVRASM ver. 2.2.7  \\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Da
                                  ;	call DELAY
                                  */
                                  ; SPELAR KODEN - pixeln
-000064 e014                      	ldi r17, 0x04 ; BLÅ
-000065 940e 007a                 	call SPI_SEND
-000067 e010                      	ldi r17, 0x00  ; GRÖN
-000068 940e 007a                 	call SPI_SEND		
-00006a e010                      	ldi r17, 0x00  ; RÖD
-00006b 940e 007a                 	call SPI_SEND
-00006d ea13                      	ldi r17, $A3 ; VÄLJ VILKEN ELLER VILKA RADER SOM SKA VARA AV/PÅ
-00006e 940e 007a                 	call SPI_SEND
-000070 9a2a                      	sbi PORTB, 2
-000071 982a                      	cbi PORTB, 2
-000072 940e 007b                 	call WAIT_SEND
+00006a e014                      	ldi r17, 0x04 ; BLÅ
+00006b 940e 0080                 	call SPI_SEND
+00006d e010                      	ldi r17, 0x00  ; GRÖN
+00006e 940e 0080                 	call SPI_SEND		
+000070 e010                      	ldi r17, 0x00  ; RÖD
+000071 940e 0080                 	call SPI_SEND
+000073 ea13                      	ldi r17, $A3 ; VÄLJ VILKEN ELLER VILKA RADER SOM SKA VARA AV/PÅ
+000074 940e 0080                 	call SPI_SEND
+000076 9a2a                      	sbi PORTB, 2
+000077 982a                      	cbi PORTB, 2
+000078 940e 0081                 	call WAIT_SEND
                                  
                                  
                                  
                                  
                                  ;	ldi r16, 100
                                  ;	call DELAY   
-000074 9508                      	ret
+00007a 9508                      	ret
                                  
                                  SPI_MASTERINIT:
-000075 e21c                      	ldi r17, (1<<PB3) | (1<<PB5) | (1<<PB2)
-000076 b914                      	out DDRB, r17
-000077 e511                      	ldi r17, (1<<SPE) | (1<<MSTR) | (1<<SPR0)
-000078 bd1c                      	out SPCR, r17
-000079 9508                      	ret
+00007b e21c                      	ldi r17, (1<<PB3) | (1<<PB5) | (1<<PB2)
+00007c b914                      	out DDRB, r17
+00007d e511                      	ldi r17, (1<<SPE) | (1<<MSTR) | (1<<SPR0)
+00007e bd1c                      	out SPCR, r17
+00007f 9508                      	ret
                                  
                                  SPI_SEND:
-00007a bd1e                      	out SPDR, r17  ; Skickar ut data seriellt, bit fr bit (SPDR = SPI-data register)
+000080 bd1e                      	out SPDR, r17  ; Skickar ut data seriellt, bit fr bit (SPDR = SPI-data register)
                                  WAIT_SEND:
-00007b b51d                      	in r17, SPSR   ;  ls in frn SPI-status register
-00007c ff17                      	sbrs r17, SPIF ; kolla om 7:e biten r set (en 1:a), flagga fr processens status
-00007d cffd                      	rjmp WAIT_SEND
-00007e 9508                      	ret
+000081 b51d                      	in r17, SPSR   ;  ls in frn SPI-status register
+000082 ff17                      	sbrs r17, SPIF ; kolla om 7:e biten r set (en 1:a), flagga fr processens status
+000083 cffd                      	rjmp WAIT_SEND
+000084 9508                      	ret
 
 
 RESOURCE USE INFORMATION
@@ -1179,7 +1184,7 @@ counted separately from r26..r31 here.
 "ATmega328P" register use summary:
 x  :   2 y  :   1 z  :   1 r0 :   0 r1 :   0 r2 :   0 r3 :   0 r4 :   0 
 r5 :   0 r6 :   0 r7 :   0 r8 :   0 r9 :   0 r10:   0 r11:   0 r12:   0 
-r13:   0 r14:   0 r15:   0 r16:  17 r17:  23 r18:   4 r19:   0 r20:   0 
+r13:   0 r14:   0 r15:   0 r16:  21 r17:  23 r18:   4 r19:   0 r20:   0 
 r21:   0 r22:   0 r23:   0 r24:   0 r25:   0 r26:   2 r27:   2 r28:   1 
 r29:   1 r30:   1 r31:   1 
 Registers used: 12 out of 35 (34.3%)
@@ -1195,21 +1200,21 @@ clc   :   0 clh   :   0 cli   :   0 cln   :   0 clr   :   1 cls   :   0
 clt   :   0 clv   :   0 clz   :   0 com   :   1 cp    :   0 cpc   :   0 
 cpi   :   1 cpse  :   0 dec   :   3 eor   :   0 fmul  :   0 fmuls :   0 
 fmulsu:   0 icall :   0 ijmp  :   0 in    :   1 inc   :   1 jmp   :   1 
-ld    :   3 ldd   :   0 ldi   :  26 lds   :   0 lpm   :   0 lsl   :   1 
+ld    :   3 ldd   :   0 ldi   :  28 lds   :   0 lpm   :   0 lsl   :   1 
 lsr   :   0 mov   :   2 movw  :   0 mul   :   0 muls  :   0 mulsu :   0 
 neg   :   0 nop   :   0 or    :   0 ori   :   0 out   :   5 pop   :   0 
 push  :   0 rcall :   0 ret   :  11 reti  :   0 rjmp  :   2 rol   :   0 
 ror   :   0 sbc   :   0 sbci  :   0 sbi   :   2 sbic  :   0 sbis  :   0 
 sbiw  :   0 sbr   :   0 sbrc  :   0 sbrs  :   1 sec   :   0 seh   :   0 
 sei   :   0 sen   :   0 ser   :   0 ses   :   0 set   :   0 sev   :   0 
-sez   :   0 sleep :   0 spm   :   0 st    :   1 std   :   0 sts   :   3 
+sez   :   0 sleep :   0 spm   :   0 st    :   1 std   :   0 sts   :   5 
 sub   :   0 subi  :   0 swap  :   0 tst   :   0 wdr   :   0 
 Instructions used: 21 out of 113 (18.6%)
 
 "ATmega328P" memory use summary [bytes]:
 Segment   Begin    End      Code   Data   Used    Size   Use%
 ---------------------------------------------------------------
-[.cseg] 0x000000 0x0000fe    254      0    254   32768   0.8%
+[.cseg] 0x000000 0x00010a    266      0    266   32768   0.8%
 [.dseg] 0x000100 0x000118      0     24     24    2048   1.2%
 [.eseg] 0x000000 0x000000      0      0      0    1024   0.0%
 
