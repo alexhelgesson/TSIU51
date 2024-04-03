@@ -49,6 +49,8 @@ BEGIN:
 	call	HW_INIT
 	call	SW_INIT
 
+	//rjmp	GAME_LOOP
+
 	rjmp	TEST
 
 HW_INIT:
@@ -89,6 +91,34 @@ SOFT_START:
 	ldi		r16, 3
 	sts		APPLE_POS_Y, r16
 	ret	
+
+
+GAME_LOOP:
+	//CHECK IF SNAKE LENGHT 64, if so reset
+	call	SET_DIR
+	call	MOVE_SNAKE_HEAD
+	ld		r16, X+
+	lds		r17, APPLE_POS_Y
+	cp		r16, r17
+	brne	no_same
+y_same:
+	ld		r16, X
+	lds		r17, APPLE_POS_X
+	breq	no_same
+x_same:
+	//call	NEW_APPLE	//remove apple spawn new apple
+	//call	INC_SCORE	//+1 score
+	call	SOUND
+	rjmp	check_done
+no_same:
+	inc		YL	//tail_ptr + 1
+	inc		YL
+check_done:
+	dec		XL
+	call	DISPLAY_ALL
+	//call	DISPLAY_SCORE
+	call	GAME_DELAY	//wait rutine so game dont go brrrrr
+	rjmp	GAME_LOOP
 
 DISPLAY_ALL:
 	call	CLEAR_VMEM
@@ -151,6 +181,78 @@ pos_x_to_vram_loop:
 	rjmp	pos_x_to_vram_loop
 pos_to_vram_done:
 	ret
+
+SET_DIR:
+	call	READ_JOY_L
+	lds		r16, JOY_L_H
+	lds		r17, JOY_L_V
+horizontal:
+	cpi		r16, $00
+	breq	set_dir_left
+	cpi		r16, $03
+	breq	set_dir_right
+	cpi		r17, $00
+	breq	set_dir_down
+	cpi		r17, $03
+	breq	set_dir_up
+	rjmp	return
+set_dir_left:
+	ldi		r18, left
+	rjmp	store_dir
+set_dir_right:
+	ldi		r18, right
+	rjmp	store_dir
+set_dir_down:
+	ldi		r18, down
+	rjmp	store_dir
+set_dir_up:
+	ldi		r18, up
+store_dir:
+	sts		SNAKE_DIR, r18
+return:
+	ret
+
+MOVE_SNAKE_HEAD:
+	ld		r16, X+
+	ld		r17, X+
+	cpi		XL, $80
+	brlo	new_head_pos
+reset_head:
+	andi	XL, $7F
+new_head_pos:
+	lds		r18, SNAKE_DIR
+	cpi		r18, up
+	breq	head_up
+	cpi		r18, down
+	breq	head_down
+	cpi		r18, left
+	breq	head_left
+head_right:
+	dec		r17
+	rjmp	head_moved
+head_up:
+	dec		r16
+	rjmp	head_moved
+head_down:
+	inc		r16
+	rjmp	head_moved
+head_left:
+	inc		r17
+head_moved:
+	st		X+, r16
+	st		X, r17
+	dec		XL
+	ret
+
+GAME_DELAY:
+	ldi		r18, $FF//$03	//<60fps
+    ldi		r19, $FF//$20	//
+game_delay_inner:
+    dec		r19 
+    brne	game_delay_inner 
+    dec		r18 
+    brne	game_delay_inner 
+    ret           
 
 TEST:
 	call	SOUND

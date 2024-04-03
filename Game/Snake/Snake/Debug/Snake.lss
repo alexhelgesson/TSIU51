@@ -1,40 +1,40 @@
 
-AVRASM ver. 2.2.7  X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm Wed Apr 03 13:27:40 2024
+AVRASM ver. 2.2.8  D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm Wed Apr 03 22:23:35 2024
 
 [builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc\m328pdef.inc'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(8): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver_constants.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver_constants.asm(1): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER_CONSTANTS.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(9): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver_constants.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(10): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\DAMX_driver_constants.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(30): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver_variabels.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(31): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver_variables.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver_variables.asm(1): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER_VARIABLES.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(32): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\DAMX_driver_variabels.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(182): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(183): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm(99): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_BUSS_MANIP.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm(100): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm(101): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_GETTERS.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(184): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(185): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\DAMX_driver.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(186): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\GETTERS.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(8): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver_constants.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver_constants.asm(1): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_DRIVER_CONSTANTS.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(9): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver_constants.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(10): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver_constants.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(30): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\JS_driver_variabels.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(31): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver_variables.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver_variables.asm(1): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_DRIVER_VARIABLES.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(32): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver_variabels.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(293): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\JS_driver.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(294): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm(99): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_BUSS_MANIP.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm(100): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_DRIVER.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm(101): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_GETTERS.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(295): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(296): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(297): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\GETTERS.asm'
 [builtin](2): Including file 'C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc\m328pdef.inc'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(8): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver_constants.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver_constants.asm(1): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER_CONSTANTS.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(9): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver_constants.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(10): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\DAMX_driver_constants.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(30): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver_variabels.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(31): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver_variables.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver_variables.asm(1): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER_VARIABLES.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(32): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\DAMX_driver_variabels.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(182): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(183): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm(99): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_BUSS_MANIP.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm(100): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm(101): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_GETTERS.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(184): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(185): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\DAMX_driver.asm'
-X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(186): Including file 'X:\kurser\TSIU51\project\proj\Game\Snake\Snake\GETTERS.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(8): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver_constants.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver_constants.asm(1): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_DRIVER_CONSTANTS.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(9): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver_constants.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(10): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver_constants.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(30): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\JS_driver_variabels.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(31): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver_variables.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver_variables.asm(1): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_DRIVER_VARIABLES.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(32): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver_variabels.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(293): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\JS_driver.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(294): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm(99): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_BUSS_MANIP.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm(100): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_DRIVER.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm(101): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_GETTERS.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(295): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(296): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm'
+D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm(297): Including file 'D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\GETTERS.asm'
                                  
                                  ;constants
                                  
@@ -1095,12 +1095,14 @@ X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(186): Including file 'X:
 000006 940e 000b                 	call	HW_INIT
 000008 940e 0012                 	call	SW_INIT
                                  
-00000a c065                      	rjmp	TEST
+                                 	//rjmp	GAME_LOOP
+                                 
+00000a c0b5                      	rjmp	TEST
                                  
                                  HW_INIT:
-00000b 940e 008d                 	call	JOY_INIT
-00000d 940e 01ee                 	call	SPEAKER_INIT
-00000f 940e 0250                 	call	SPI_MASTERINIT
+00000b 940e 00dd                 	call	JOY_INIT
+00000d 940e 023e                 	call	SPEAKER_INIT
+00000f 940e 02a0                 	call	SPI_MASTERINIT
                                  
 000011 9508                      	ret
                                  
@@ -1136,101 +1138,210 @@ X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(186): Including file 'X:
 00002a 9300 0102                 	sts		APPLE_POS_Y, r16
 00002c 9508                      	ret	
                                  
+                                 
+                                 GAME_LOOP:
+                                 	//CHECK IF SNAKE LENGHT 64, if so reset
+00002d 940e 0088                 	call	SET_DIR
+00002f 940e 00a1                 	call	MOVE_SNAKE_HEAD
+000031 910d                      	ld		r16, X+
+000032 9110 0102                 	lds		r17, APPLE_POS_Y
+000034 1701                      	cp		r16, r17
+000035 f439                      	brne	no_same
+                                 y_same:
+000036 910c                      	ld		r16, X
+000037 9110 0101                 	lds		r17, APPLE_POS_X
+000039 f019                      	breq	no_same
+                                 x_same:
+                                 	//call	NEW_APPLE	//remove apple spawn new apple
+                                 	//call	INC_SCORE	//+1 score
+00003a 940e 022a                 	call	SOUND
+00003c c002                      	rjmp	check_done
+                                 no_same:
+00003d 95c3                      	inc		YL	//tail_ptr + 1
+00003e 95c3                      	inc		YL
+                                 check_done:
+00003f 95aa                      	dec		XL
+                                 	/*
+                                 	head on apple?
+                                 		no: 
+                                 			remove tail
+                                 			tail_ptr + 1
+                                 		yes:
+                                 			remove apple
+                                 			+1 score
+                                 			spawn new apple
+                                 	*/
+000040 940e 0045                 	call	DISPLAY_ALL
+000042 940e 00b9                 	call	GAME_DELAY	//wait rutine so game dont go brrrrr
+000044 cfe8                      	rjmp	GAME_LOOP
+                                 
                                  DISPLAY_ALL:
-00002d 940e 0242                 	call	CLEAR_VMEM
+000045 940e 0292                 	call	CLEAR_VMEM
                                  display_apple:
-00002f 9100 0102                 	lds		r16, APPLE_POS_Y
-000031 e9e4                      	ldi		ZL, low(DISP_R)
-000032 e0f5                      	ldi		ZH, high(DISP_R)
-000033 0fe0                      	add		ZL, r16
-000034 2700                      	clr		r16
-000035 1ff0                      	adc		ZH, r16
-000036 9100 0101                 	lds		r16, APPLE_POS_X
-000038 940e 0069
-00003a 8120
-00003b 2b21
-00003c 8320                      	ld_disp_to_Z
+000047 9100 0102                 	lds		r16, APPLE_POS_Y
+000049 e9e4                      	ldi		ZL, low(DISP_R)
+00004a e0f5                      	ldi		ZH, high(DISP_R)
+00004b 0fe0                      	add		ZL, r16
+00004c 2700                      	clr		r16
+00004d 1ff0                      	adc		ZH, r16
+00004e 9100 0101                 	lds		r16, APPLE_POS_X
+000050 940e 0081
+000052 8120
+000053 2b21
+000054 8320                      	ld_disp_to_Z
                                  
-00003d 01fe                      	movw	Z, Y
+000055 01fe                      	movw	Z, Y
                                  display_snake_body:
-00003e 9101                      	ld		r16, Z+
-00003f 93ef                      	push	ZL
-000040 93ff                      	push	ZH
-000041 e9ec                      	ldi		ZL, low(DISP_G)
-000042 e0f5                      	ldi		ZH, high(DISP_G)
-000043 0fe0                      	add		ZL, r16
-000044 2700                      	clr		r16
-000045 1ff0                      	adc		ZH, r16
-000046 2f6e                      	mov		r22, ZL
-000047 2f7f                      	mov		r23, ZH
-000048 91ff                      	pop		ZH
-000049 91ef                      	pop		ZL
-00004a 9101                      	ld		r16, Z+
-00004b 93ef                      	push	ZL
-00004c 93ff                      	push	ZH
-00004d 2fe6                      	mov		ZL, r22
-00004e 2ff7                      	mov		ZH, r23
-00004f 940e 0069
-000051 8120
-000052 2b21
-000053 8320                      	ld_disp_to_z
-000054 91ff                      	pop		ZH
-000055 91ef                      	pop		ZL
-000056 17ea                      	cp		ZL, XL
-000057 f009                      	breq	display_snake_head
-000058 cfe5                      	rjmp	display_snake_body
+000056 9101                      	ld		r16, Z+
+000057 93ef                      	push	ZL
+000058 93ff                      	push	ZH
+000059 e9ec                      	ldi		ZL, low(DISP_G)
+00005a e0f5                      	ldi		ZH, high(DISP_G)
+00005b 0fe0                      	add		ZL, r16
+00005c 2700                      	clr		r16
+00005d 1ff0                      	adc		ZH, r16
+00005e 2f6e                      	mov		r22, ZL
+00005f 2f7f                      	mov		r23, ZH
+000060 91ff                      	pop		ZH
+000061 91ef                      	pop		ZL
+000062 9101                      	ld		r16, Z+
+000063 93ef                      	push	ZL
+000064 93ff                      	push	ZH
+000065 2fe6                      	mov		ZL, r22
+000066 2ff7                      	mov		ZH, r23
+000067 940e 0081
+000069 8120
+00006a 2b21
+00006b 8320                      	ld_disp_to_z
+00006c 91ff                      	pop		ZH
+00006d 91ef                      	pop		ZL
+00006e 17ea                      	cp		ZL, XL
+00006f f009                      	breq	display_snake_head
+000070 cfe5                      	rjmp	display_snake_body
                                  display_snake_head:
-000059 910d                      	ld		r16, X+
-00005a e8ec                      	ldi		ZL, low(DISP_B)
-00005b e0f5                      	ldi		ZH, high(DISP_B)
-00005c 0fe0                      	add		ZL, r16
-00005d 2700                      	clr		r16
-00005e 1ff0                      	adc		ZH, r16
-00005f 910c                      	ld		r16, X
-000060 95aa                      	dec		XL
-000061 940e 0069
-000063 8120
-000064 2b21
-000065 8320                      	ld_disp_to_Z
+000071 910d                      	ld		r16, X+
+000072 e8ec                      	ldi		ZL, low(DISP_B)
+000073 e0f5                      	ldi		ZH, high(DISP_B)
+000074 0fe0                      	add		ZL, r16
+000075 2700                      	clr		r16
+000076 1ff0                      	adc		ZH, r16
+000077 910c                      	ld		r16, X
+000078 95aa                      	dec		XL
+000079 940e 0081
+00007b 8120
+00007c 2b21
+00007d 8320                      	ld_disp_to_Z
                                  
-000066 940e 01f1                 	call	DISPLAY_DAMX
-000068 9508                      	ret
+00007e 940e 0241                 	call	DISPLAY_DAMX
+000080 9508                      	ret
                                  
                                  POS_TO_VRAM:
-000069 e011                      	ldi		r17, 1
+000081 e011                      	ldi		r17, 1
                                  pos_x_to_vram_loop:
-00006a 3000                      	cpi		r16, 0
-00006b f019                      	breq	pos_to_vram_done
-00006c 0f11                      	lsl		r17
-00006d 950a                      	dec		r16
-00006e cffb                      	rjmp	pos_x_to_vram_loop
+000082 3000                      	cpi		r16, 0
+000083 f019                      	breq	pos_to_vram_done
+000084 0f11                      	lsl		r17
+000085 950a                      	dec		r16
+000086 cffb                      	rjmp	pos_x_to_vram_loop
                                  pos_to_vram_done:
-00006f 9508                      	ret
+000087 9508                      	ret
+                                 
+                                 SET_DIR:
+000088 940e 00e6                 	call	READ_JOY_L
+00008a 9100 0581                 	lds		r16, JOY_L_H
+00008c 9110 0580                 	lds		r17, JOY_L_V
+                                 horizontal:
+00008e 3000                      	cpi		r16, $00
+00008f f039                      	breq	set_dir_left
+000090 3003                      	cpi		r16, $03
+000091 f039                      	breq	set_dir_right
+000092 3010                      	cpi		r17, $00
+000093 f039                      	breq	set_dir_down
+000094 3013                      	cpi		r17, $03
+000095 f039                      	breq	set_dir_up
+000096 c009                      	rjmp	return
+                                 set_dir_left:
+000097 e022                      	ldi		r18, left
+000098 c005                      	rjmp	store_dir
+                                 set_dir_right:
+000099 e020                      	ldi		r18, right
+00009a c003                      	rjmp	store_dir
+                                 set_dir_down:
+00009b e021                      	ldi		r18, down
+00009c c001                      	rjmp	store_dir
+                                 set_dir_up:
+00009d e023                      	ldi		r18, up
+                                 store_dir:
+00009e 9320 0100                 	sts		SNAKE_DIR, r18
+                                 return:
+0000a0 9508                      	ret
+                                 
+                                 MOVE_SNAKE_HEAD:
+0000a1 910d                      	ld		r16, X+
+0000a2 911d                      	ld		r17, X+
+0000a3 38a0                      	cpi		XL, $80
+0000a4 f008                      	brlo	new_head_pos
+                                 reset_head:
+0000a5 77af                      	andi	XL, $7F
+                                 new_head_pos:
+0000a6 9120 0100                 	lds		r18, SNAKE_DIR
+0000a8 3023                      	cpi		r18, up
+0000a9 f031                      	breq	head_up
+0000aa 3021                      	cpi		r18, down
+0000ab f031                      	breq	head_down
+0000ac 3022                      	cpi		r18, left
+0000ad f031                      	breq	head_left
+                                 head_right:
+0000ae 951a                      	dec		r17
+0000af c005                      	rjmp	head_moved
+                                 head_up:
+0000b0 950a                      	dec		r16
+0000b1 c003                      	rjmp	head_moved
+                                 head_down:
+0000b2 9503                      	inc		r16
+0000b3 c001                      	rjmp	head_moved
+                                 head_left:
+0000b4 9513                      	inc		r17
+                                 head_moved:
+0000b5 930d                      	st		X+, r16
+0000b6 931c                      	st		X, r17
+0000b7 95aa                      	dec		XL
+0000b8 9508                      	ret
+                                 
+                                 GAME_DELAY:
+0000b9 ef2f                      	ldi		r18, $FF//$03	//<60fps
+0000ba ef3f                          ldi		r19, $FF//$20	//
+                                 game_delay_inner:
+0000bb 953a                          dec		r19 
+0000bc f7f1                          brne	game_delay_inner 
+0000bd 952a                          dec		r18 
+0000be f7e1                          brne	game_delay_inner 
+0000bf 9508                          ret           
                                  
                                  TEST:
-000070 940e 01da                 	call	SOUND
+0000c0 940e 022a                 	call	SOUND
                                  endtest:
-000072 940e 002d                 	call	DISPLAY_ALL
-000074 940e 0096                 	call	READ_JOY_L
-000076 9100 0581                 	lds		r16, JOY_L_H
-000078 0f00                      	lsl		r16
-000079 0f00                      	lsl		r16
-00007a 0f00                      	lsl		r16
-00007b 0f00                      	lsl		r16
-00007c 9110 0580                 	lds		r17, JOY_L_V
-00007e 2b01                      	or		r16, r17
-00007f 93af                      	push	XL					;GLÖM INTE INNAN SKÄRM!!!!!!!!!!
-000080 93bf                      	push	XH
-000081 93ef                      	push	ZL
-000082 93ff                      	push	ZH
-000083 940e 00f2                 	call	GET_NUMBER_TO_DISPLAY
-000085 930c                      	st		X,	r16
-000086 940e 00d5                 	call	WRITE_TO_7SEG
-000088 91ff                      	pop		ZH
-000089 91ef                      	pop		ZL
-00008a 91bf                      	pop		XH
-00008b 91af                      	pop		XL
-00008c cfe5                      	rjmp	endtest
+0000c2 940e 0045                 	call	DISPLAY_ALL
+0000c4 940e 00e6                 	call	READ_JOY_L
+0000c6 9100 0581                 	lds		r16, JOY_L_H
+0000c8 0f00                      	lsl		r16
+0000c9 0f00                      	lsl		r16
+0000ca 0f00                      	lsl		r16
+0000cb 0f00                      	lsl		r16
+0000cc 9110 0580                 	lds		r17, JOY_L_V
+0000ce 2b01                      	or		r16, r17
+0000cf 93af                      	push	XL					;GLÖM INTE INNAN SKÄRM!!!!!!!!!!
+0000d0 93bf                      	push	XH
+0000d1 93ef                      	push	ZL
+0000d2 93ff                      	push	ZH
+0000d3 940e 0142                 	call	GET_NUMBER_TO_DISPLAY
+0000d5 930c                      	st		X,	r16
+0000d6 940e 0125                 	call	WRITE_TO_7SEG
+0000d8 91ff                      	pop		ZH
+0000d9 91ef                      	pop		ZL
+0000da 91bf                      	pop		XH
+0000db 91af                      	pop		XL
+0000dc cfe5                      	rjmp	endtest
                                  
                                  ;code includes
                                  
@@ -1239,519 +1350,519 @@ X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm(186): Including file 'X:
                                  
                                  JOY_INIT:
                                  	;JOY_LEFT vertical är kopplad till PC3(MUX3-0 = 0011), Horizontal till PC2(MUX3-0 = 0010) i ADMUX
-00008d 2700                      	clr		r16
+0000dd 2700                      	clr		r16
                                  	;			  ENABLE	------------clk/32------------				
-00008e e805                      	ldi		r16, (1<<ADEN)|(1<<ADPS2)|(0<<ADPS1)|(1<<ADPS0)
-00008f 9300 007a                 	sts		ADCSRA, r16
+0000de e805                      	ldi		r16, (1<<ADEN)|(1<<ADPS2)|(0<<ADPS1)|(1<<ADPS0)
+0000df 9300 007a                 	sts		ADCSRA, r16
                                  
-000091 2700                      	clr		r16
+0000e1 2700                      	clr		r16
                                  	;			  ------Vref 5v------	R-adjstd
-000092 e400                      	ldi		r16, (0<<REFS1)|(1<<REFS0)|(0<<ADLAR)
-000093 9300 007c                 	sts		ADMUX, r16
+0000e2 e400                      	ldi		r16, (0<<REFS1)|(1<<REFS0)|(0<<ADLAR)
+0000e3 9300 007c                 	sts		ADMUX, r16
                                  
-000095 9508                      	ret
+0000e5 9508                      	ret
                                  
                                  READ_JOY_L:
-000096 93af                      	push	XL
-000097 93bf                      	push	XH
-000098 93cf                      	push	YL
-000099 93df                      	push	YH
-00009a 93ef                      	push	ZL
-00009b 93ff                      	push	ZH
+0000e6 93af                      	push	XL
+0000e7 93bf                      	push	XH
+0000e8 93cf                      	push	YL
+0000e9 93df                      	push	YH
+0000ea 93ef                      	push	ZL
+0000eb 93ff                      	push	ZH
                                  
-00009c 9100 007c                 	lds		r16, ADMUX
-00009e 7f00                      	andi	r16, 0xf0
+0000ec 9100 007c                 	lds		r16, ADMUX
+0000ee 7f00                      	andi	r16, 0xf0
                                  	;			  -----------------PC2-----------------
-00009f 6002                      	ori		r16, (0<<MUX3)|(0<<MUX2)|(1<<MUX1)|(0<<MUX0)
-0000a0 9300 007c                 	sts		ADMUX, r16
-0000a2 940e 00bd                 	call	START_ADC
-0000a4 9100 0079                 	lds		r16, ADCH
-0000a6 940e 00ca                 	call	GET_JOY_L_H
-0000a8 930c                      	st		X, r16
+0000ef 6002                      	ori		r16, (0<<MUX3)|(0<<MUX2)|(1<<MUX1)|(0<<MUX0)
+0000f0 9300 007c                 	sts		ADMUX, r16
+0000f2 940e 010d                 	call	START_ADC
+0000f4 9100 0079                 	lds		r16, ADCH
+0000f6 940e 011a                 	call	GET_JOY_L_H
+0000f8 930c                      	st		X, r16
                                  
-0000a9 9100 007c                 	lds		r16, ADMUX
-0000ab 7f00                      	andi	r16, 0xf0
+0000f9 9100 007c                 	lds		r16, ADMUX
+0000fb 7f00                      	andi	r16, 0xf0
                                  	;			  -----------------PC3-----------------
-0000ac 6003                      	ori		r16, (0<<MUX3)|(0<<MUX2)|(1<<MUX1)|(1<<MUX0)
-0000ad 9300 007c                 	sts		ADMUX, r16
-0000af 940e 00bd                 	call	START_ADC
-0000b1 9100 0079                 	lds		r16, ADCH
-0000b3 940e 00c7                 	call	GET_JOY_L_V
-0000b5 930c                      	st		X, r16
+0000fc 6003                      	ori		r16, (0<<MUX3)|(0<<MUX2)|(1<<MUX1)|(1<<MUX0)
+0000fd 9300 007c                 	sts		ADMUX, r16
+0000ff 940e 010d                 	call	START_ADC
+000101 9100 0079                 	lds		r16, ADCH
+000103 940e 0117                 	call	GET_JOY_L_V
+000105 930c                      	st		X, r16
                                  
-0000b6 91ff                      	pop		ZH
-0000b7 91ef                      	pop		ZL
-0000b8 91df                      	pop		YH
-0000b9 91cf                      	pop		YL
-0000ba 91bf                      	pop		XH
-0000bb 91af                      	pop		XL
-0000bc 9508                      	ret
+000106 91ff                      	pop		ZH
+000107 91ef                      	pop		ZL
+000108 91df                      	pop		YH
+000109 91cf                      	pop		YL
+00010a 91bf                      	pop		XH
+00010b 91af                      	pop		XL
+00010c 9508                      	ret
                                  
                                  START_ADC:
-0000bd 9100 007a                 	lds		r16, ADCSRA
-0000bf 6400                      	ori		r16, (1<<ADSC)
-0000c0 9300 007a                 	sts		ADCSRA, r16
+00010d 9100 007a                 	lds		r16, ADCSRA
+00010f 6400                      	ori		r16, (1<<ADSC)
+000110 9300 007a                 	sts		ADCSRA, r16
                                  waitforconv:
-0000c2 9100 007a                 	lds		r16, ADCSRA
-0000c4 fd06                      	sbrc	r16, ADSC
-0000c5 cffc                      	rjmp	waitforconv
-0000c6 9508                      	ret
+000112 9100 007a                 	lds		r16, ADCSRA
+000114 fd06                      	sbrc	r16, ADSC
+000115 cffc                      	rjmp	waitforconv
+000116 9508                      	ret
                                  
                                  GET_JOY_L_V:
-0000c7 e8a0                      	ldi		XL, LOW(JOY_L_V)
-0000c8 e0b5                      	ldi		XH, HIGH(JOY_L_V)
-0000c9 9508                      	ret
+000117 e8a0                      	ldi		XL, LOW(JOY_L_V)
+000118 e0b5                      	ldi		XH, HIGH(JOY_L_V)
+000119 9508                      	ret
                                  
                                  GET_JOY_L_H:
-0000ca e8a1                      	ldi		XL, LOW(JOY_L_H)
-0000cb e0b5                      	ldi		XH, HIGH(JOY_L_H)
+00011a e8a1                      	ldi		XL, LOW(JOY_L_H)
+00011b e0b5                      	ldi		XH, HIGH(JOY_L_H)
                                  .include	"SEGMENTDISP_driver.asm"
-0000cc 9508                      
+00011c 9508                      
                                  SEG_TAB: 
-0000cd 063f
-0000ce 4f5b
-0000cf 6d66
-0000d0 077d
-0000d1 6f7f
-0000d2 7c77
-0000d3 5e39
-0000d4 7179                      	.db		$3F, $06, $5B, $4F, $66, $6D, $7D, $07, $7F, $6F, $77, $7C, $39, $5E, $79, $71 
+00011d 063f
+00011e 4f5b
+00011f 6d66
+000120 077d
+000121 6f7f
+000122 7c77
+000123 5e39
+000124 7179                      	.db		$3F, $06, $5B, $4F, $66, $6D, $7D, $07, $7F, $6F, $77, $7C, $39, $5E, $79, $71 
                                  
                                  WRITE_TO_7SEG:
-0000d5 940e 00e0                 	call	GET_LEFT_BYTE
-0000d7 940e 00eb                 	call	GET_RIGHT_BYTE
-0000d9 940e 011a                 	call	DECODE
-0000db 940e 00fb                 	call	RIGHT_SEG
-0000dd 940e 0109                 	call	LEFT_SEG
-0000df 9508                      	ret
+000125 940e 0130                 	call	GET_LEFT_BYTE
+000127 940e 013b                 	call	GET_RIGHT_BYTE
+000129 940e 016a                 	call	DECODE
+00012b 940e 014b                 	call	RIGHT_SEG
+00012d 940e 0159                 	call	LEFT_SEG
+00012f 9508                      	ret
                                  	
                                  
                                  GET_LEFT_BYTE:
-0000e0 9140 0588                 	lds		r20, NUMBER_TO_DISPLAY
-0000e2 7f40                      	andi	r20, $F0
-0000e3 9546                      	lsr		r20
-0000e4 9546                      	lsr		r20
-0000e5 9546                      	lsr		r20
-0000e6 9546                      	lsr		r20
-0000e7 940e 00f5                 	call	GET_LEFT_VALUE
-0000e9 934c                      	st		X, r20
-0000ea 9508                      	ret
+000130 9140 0588                 	lds		r20, NUMBER_TO_DISPLAY
+000132 7f40                      	andi	r20, $F0
+000133 9546                      	lsr		r20
+000134 9546                      	lsr		r20
+000135 9546                      	lsr		r20
+000136 9546                      	lsr		r20
+000137 940e 0145                 	call	GET_LEFT_VALUE
+000139 934c                      	st		X, r20
+00013a 9508                      	ret
                                  
                                  GET_RIGHT_BYTE:
-0000eb 9140 0588                 	lds		r20, NUMBER_TO_DISPLAY
-0000ed 704f                      	andi	r20, $0F
-0000ee 940e 00f8                 	call	GET_RIGHT_VALUE
-0000f0 934c                      	st		X, r20
-0000f1 9508                      	ret
+00013b 9140 0588                 	lds		r20, NUMBER_TO_DISPLAY
+00013d 704f                      	andi	r20, $0F
+00013e 940e 0148                 	call	GET_RIGHT_VALUE
+000140 934c                      	st		X, r20
+000141 9508                      	ret
                                  
                                  GET_NUMBER_TO_DISPLAY:
-0000f2 e8a8                      	ldi		XL,	LOW(NUMBER_TO_DISPLAY)
-0000f3 e0b5                      	ldi		XH,	HIGH(NUMBER_TO_DISPLAY)
-0000f4 9508                      	ret
+000142 e8a8                      	ldi		XL,	LOW(NUMBER_TO_DISPLAY)
+000143 e0b5                      	ldi		XH,	HIGH(NUMBER_TO_DISPLAY)
+000144 9508                      	ret
                                  
                                  GET_LEFT_VALUE:
-0000f5 e8aa                      	ldi		XL,	LOW(LEFT_VALUE)
-0000f6 e0b5                      	ldi		XH,	HIGH(LEFT_VALUE)
-0000f7 9508                      	ret
+000145 e8aa                      	ldi		XL,	LOW(LEFT_VALUE)
+000146 e0b5                      	ldi		XH,	HIGH(LEFT_VALUE)
+000147 9508                      	ret
                                  
                                  GET_RIGHT_VALUE:
-0000f8 e8ab                      	ldi		XL,	LOW(RIGHT_VALUE)
-0000f9 e0b5                      	ldi		XH,	HIGH(RIGHT_VALUE)
-0000fa 9508                      	ret
+000148 e8ab                      	ldi		XL,	LOW(RIGHT_VALUE)
+000149 e0b5                      	ldi		XH,	HIGH(RIGHT_VALUE)
+00014a 9508                      	ret
                                  
                                  
                                  RIGHT_SEG:
-0000fb 940e 01d4                 	call	GET_DATA
-0000fd 9100 058b                 	lds		r16, RIGHT_VALUE
-0000ff 930c                      	st		x, r16
-000100 940e 01c8                 	call	GET_ADDRES
-000102 e205                      	ldi		r16, RIGHT_SEG_ADR
-000103 930c                      	st		X, r16
-000104 940e 0160                 	call	MAKE_ADDR_SLA_RW
-000106 940e 018b                 	call	TWI_SEND
-000108 9508                      	ret
+00014b 940e 0224                 	call	GET_DATA
+00014d 9100 058b                 	lds		r16, RIGHT_VALUE
+00014f 930c                      	st		x, r16
+000150 940e 0218                 	call	GET_ADDRES
+000152 e205                      	ldi		r16, RIGHT_SEG_ADR
+000153 930c                      	st		X, r16
+000154 940e 01b0                 	call	MAKE_ADDR_SLA_RW
+000156 940e 01db                 	call	TWI_SEND
+000158 9508                      	ret
                                  
                                  LEFT_SEG:
-000109 940e 01d4                 	call	GET_DATA
-00010b 9100 058a                 	lds		r16, LEFT_VALUE
-00010d 930c                      	st		x, r16
-00010e 940e 01c8                 	call	GET_ADDRES
-000110 e204                      	ldi		r16, LEFT_SEG_ADR
-000111 930c                      	st		X, r16
-000112 940e 0160                 	call	MAKE_ADDR_SLA_RW
-000114 940e 018b                 	call	TWI_SEND
-000116 9508                      	ret
+000159 940e 0224                 	call	GET_DATA
+00015b 9100 058a                 	lds		r16, LEFT_VALUE
+00015d 930c                      	st		x, r16
+00015e 940e 0218                 	call	GET_ADDRES
+000160 e204                      	ldi		r16, LEFT_SEG_ADR
+000161 930c                      	st		X, r16
+000162 940e 01b0                 	call	MAKE_ADDR_SLA_RW
+000164 940e 01db                 	call	TWI_SEND
+000166 9508                      	ret
                                  
                                  
                                  LOAD_SEG_POINTER:
-000117 e9ea                      	ldi		ZL, LOW(SEG_TAB*2)
-000118 e0f1                      	ldi		ZH, HIGH(SEG_TAB*2) 
-000119 9508                      	ret
+000167 e3ea                      	ldi		ZL, LOW(SEG_TAB*2)
+000168 e0f2                      	ldi		ZH, HIGH(SEG_TAB*2) 
+000169 9508                      	ret
                                  	
                                  DECODE:
                                  	;decodes left value
-00011a 9100 058a                 	lds		r16, LEFT_VALUE
-00011c 940e 0117                 	call	LOAD_SEG_POINTER
-00011e 0fe0                      	add		ZL, r16
-00011f 2700                      	clr		r16
-000120 1ff0                      	adc		ZH, r16
-000121 940e 00f5                 	call	GET_LEFT_VALUE
-000123 9104                      	lpm		r16, Z
-000124 930c                      	st		x, r16
+00016a 9100 058a                 	lds		r16, LEFT_VALUE
+00016c 940e 0167                 	call	LOAD_SEG_POINTER
+00016e 0fe0                      	add		ZL, r16
+00016f 2700                      	clr		r16
+000170 1ff0                      	adc		ZH, r16
+000171 940e 0145                 	call	GET_LEFT_VALUE
+000173 9104                      	lpm		r16, Z
+000174 930c                      	st		x, r16
                                  	;decode right value
-000125 9100 058b                 	lds		r16, RIGHT_VALUE
-000127 940e 0117                 	call	LOAD_SEG_POINTER
-000129 0fe0                      	add		ZL, r16
-00012a 2700                      	clr		r16
-00012b 1ff0                      	adc		ZH, r16
-00012c 940e 00f8                 	call	GET_RIGHT_VALUE
-00012e 9114                      	lpm		r17, z
-00012f 931c                      	st		x, r17 
-000130 9508                      	ret
+000175 9100 058b                 	lds		r16, RIGHT_VALUE
+000177 940e 0167                 	call	LOAD_SEG_POINTER
+000179 0fe0                      	add		ZL, r16
+00017a 2700                      	clr		r16
+00017b 1ff0                      	adc		ZH, r16
+00017c 940e 0148                 	call	GET_RIGHT_VALUE
+00017e 9114                      	lpm		r17, z
+00017f 931c                      	st		x, r17 
+000180 9508                      	ret
                                  	
                                  ;includes
                                  
                                  .include "TWI_BUSS_MANIP.asm"
                                  
-000131 9a3c                      	sbi		DDRC, SDA
-000132 940e 01bd                 	call	WAIT
-000134 9a3d                      	sbi		DDRC, SCL
-000135 940e 01bd                 	call	WAIT
-000137 9508                      	ret
+000181 9a3c                      	sbi		DDRC, SDA
+000182 940e 020d                 	call	WAIT
+000184 9a3d                      	sbi		DDRC, SCL
+000185 940e 020d                 	call	WAIT
+000187 9508                      	ret
                                  
                                  STOP:
-000138 9a3c                      	sbi		DDRC, SDA
-000139 940e 01bd                 	call	WAIT
-00013b 983d                      	cbi		DDRC, SCL
-00013c 940e 01bd                 	call	WAIT
-00013e 983c                      	cbi		DDRC, SDA
-00013f 940e 01bd                 	call	WAIT
-000141 9508                      	ret	
+000188 9a3c                      	sbi		DDRC, SDA
+000189 940e 020d                 	call	WAIT
+00018b 983d                      	cbi		DDRC, SCL
+00018c 940e 020d                 	call	WAIT
+00018e 983c                      	cbi		DDRC, SDA
+00018f 940e 020d                 	call	WAIT
+000191 9508                      	ret	
                                  
                                  SDL:
-000142 9a3c                      	sbi		DDRC, SDA
-000143 940e 01bd                 	call	WAIT
-000145 983d                      	cbi		DDRC, SCL
-000146 940e 01bd                 	call	WAIT
-000148 9a3d                      	sbi		DDRC, SCL
-000149 940e 01bd                 	call	WAIT
-00014b 9508                      	ret	
+000192 9a3c                      	sbi		DDRC, SDA
+000193 940e 020d                 	call	WAIT
+000195 983d                      	cbi		DDRC, SCL
+000196 940e 020d                 	call	WAIT
+000198 9a3d                      	sbi		DDRC, SCL
+000199 940e 020d                 	call	WAIT
+00019b 9508                      	ret	
                                  
                                  SDH:
-00014c 983c                      	cbi		DDRC, SDA
-00014d 940e 01bd                 	call	WAIT
-00014f 983d                      	cbi		DDRC, SCL
-000150 940e 01bd                 	call	WAIT
-000152 9a3d                      	sbi		DDRC, SCL
-000153 940e 01bd                 	call	WAIT
-000155 9508                      	ret	
+00019c 983c                      	cbi		DDRC, SDA
+00019d 940e 020d                 	call	WAIT
+00019f 983d                      	cbi		DDRC, SCL
+0001a0 940e 020d                 	call	WAIT
+0001a2 9a3d                      	sbi		DDRC, SCL
+0001a3 940e 020d                 	call	WAIT
+0001a5 9508                      	ret	
                                  
                                  SCP_B:
-000156 940e 01bd                 	call	WAIT
-000158 983d                      	cbi		DDRC, SCL
-000159 940e 01bd                 	call	WAIT
-00015b 9508                      	ret
+0001a6 940e 020d                 	call	WAIT
+0001a8 983d                      	cbi		DDRC, SCL
+0001a9 940e 020d                 	call	WAIT
+0001ab 9508                      	ret
                                  
                                  SCP_S:
-00015c 9a3d                      	sbi		DDRC, SCL
-00015d 940e 01bd                 	call	WAIT
+0001ac 9a3d                      	sbi		DDRC, SCL
+0001ad 940e 020d                 	call	WAIT
                                  .include "TWI_DRIVER.asm"
-00015f 9508                      
+0001af 9508                      
                                  ;takes addres(ADDRES) and turns it into a twi read and write addres(SLA_R & SLA_W)
                                  MAKE_ADDR_SLA_RW:
-000160 940e 01c8                 	call	GET_ADDRES
-000162 911c                      	ld		r17, X
-000163 0f11                      	lsl		r17
-000164 940e 01cb                 	call	GET_SLA_W
-000166 931c                      	st		X, r17
-000167 6011                      	ori		r17, 1
-000168 940e 01ce                 	call	GET_SLA_R
-00016a 931c                      	st		X, r17
-00016b 9508                      	ret
+0001b0 940e 0218                 	call	GET_ADDRES
+0001b2 911c                      	ld		r17, X
+0001b3 0f11                      	lsl		r17
+0001b4 940e 021b                 	call	GET_SLA_W
+0001b6 931c                      	st		X, r17
+0001b7 6011                      	ori		r17, 1
+0001b8 940e 021e                 	call	GET_SLA_R
+0001ba 931c                      	st		X, r17
+0001bb 9508                      	ret
                                  ;---------------------------------------------------------------
                                  ;rutine for reading from twi device 
                                  TWI_READ:
-00016c 940e 0131                 	call	START
+0001bc 940e 0181                 	call	START
                                  
-00016e 940e 0198                 	call	MAKE_ADDR_R_INFO
-000170 940e 01ad                 	call	SEND_INFO
+0001be 940e 01e8                 	call	MAKE_ADDR_R_INFO
+0001c0 940e 01fd                 	call	SEND_INFO
                                  
-000172 940e 0177                 	call	SWITCHES
+0001c2 940e 01c7                 	call	SWITCHES
                                  	
-000174 940e 0138                 	call	STOP
-000176 9508                      	ret
+0001c4 940e 0188                 	call	STOP
+0001c6 9508                      	ret
                                  
                                  SWITCHES:
-000177 2700                      	clr		r16
-000178 e028                      	ldi		r18, 8
+0001c7 2700                      	clr		r16
+0001c8 e028                      	ldi		r18, 8
                                  read:
-000179 940e 0156                 	call	SCP_B
-00017b b116                      	in		r17, PINC
-00017c 940e 015c                 	call	SCP_S
-00017e fb14                      	BST		r17, SDA
-00017f f900                      	BLD		r16, 0
-000180 952a                      	dec		r18
-000181 f019                      	breq	stop_read
-000182 0f00                      	lsl		r16
-000183 940c 0179                 	jmp		read
+0001c9 940e 01a6                 	call	SCP_B
+0001cb b116                      	in		r17, PINC
+0001cc 940e 01ac                 	call	SCP_S
+0001ce fb14                      	BST		r17, SDA
+0001cf f900                      	BLD		r16, 0
+0001d0 952a                      	dec		r18
+0001d1 f019                      	breq	stop_read
+0001d2 0f00                      	lsl		r16
+0001d3 940c 01c9                 	jmp		read
                                  stop_read:
-000185 940e 0142                 	call	SDL ; send ack
-000187 940e 01d1                 	call	GET_SWITCH_STATE
-000189 930c                      	st		X, r16
-00018a 9508                      	ret
+0001d5 940e 0192                 	call	SDL ; send ack
+0001d7 940e 0221                 	call	GET_SWITCH_STATE
+0001d9 930c                      	st		X, r16
+0001da 9508                      	ret
                                  ;---------------------------------------------------------------
                                  ;rutine for sending whats in (DATA) to device on (SLA_W)
                                  TWI_SEND:
-00018b 940e 0131                 	call	START
+0001db 940e 0181                 	call	START
                                  
-00018d 940e 019f                 	call	MAKE_ADDR_W_INFO
-00018f 940e 01ad                 	call	SEND_INFO
+0001dd 940e 01ef                 	call	MAKE_ADDR_W_INFO
+0001df 940e 01fd                 	call	SEND_INFO
                                  
-000191 940e 01a6                 	call	MAKE_DATA_INFO
-000193 940e 01ad                 	call	SEND_INFO
+0001e1 940e 01f6                 	call	MAKE_DATA_INFO
+0001e3 940e 01fd                 	call	SEND_INFO
                                  	
-000195 940e 0138                 	call	STOP
-000197 9508                      	ret	
+0001e5 940e 0188                 	call	STOP
+0001e7 9508                      	ret	
                                  
                                  ;SLA_R to be called
                                  MAKE_ADDR_R_INFO:
-000198 940e 01ce                 	call	GET_SLA_R
-00019a 910c                      	ld		r16, X
-00019b 940e 01d7                 	call	GET_INFO
-00019d 930c                      	st		X, r16
-00019e 9508                      	ret
+0001e8 940e 021e                 	call	GET_SLA_R
+0001ea 910c                      	ld		r16, X
+0001eb 940e 0227                 	call	GET_INFO
+0001ed 930c                      	st		X, r16
+0001ee 9508                      	ret
                                  
                                  ;SLA_W to be called
                                  MAKE_ADDR_W_INFO:
-00019f 940e 01cb                 	call	GET_SLA_W
-0001a1 910c                      	ld		r16, X
-0001a2 940e 01d7                 	call	GET_INFO
-0001a4 930c                      	st		X, r16
-0001a5 9508                      	ret
+0001ef 940e 021b                 	call	GET_SLA_W
+0001f1 910c                      	ld		r16, X
+0001f2 940e 0227                 	call	GET_INFO
+0001f4 930c                      	st		X, r16
+0001f5 9508                      	ret
                                  
                                  ;DATA to be sent
                                  MAKE_DATA_INFO:
-0001a6 940e 01d4                 	call	GET_DATA	
-0001a8 910c                      	ld		r16, X
-0001a9 940e 01d7                 	call	GET_INFO
-0001ab 930c                      	st		X, r16
-0001ac 9508                      	ret
+0001f6 940e 0224                 	call	GET_DATA	
+0001f8 910c                      	ld		r16, X
+0001f9 940e 0227                 	call	GET_INFO
+0001fb 930c                      	st		X, r16
+0001fc 9508                      	ret
                                  
                                  ;send INFO through TWI
                                  SEND_INFO:
-0001ad 940e 01d7                 	call	GET_INFO
-0001af 911c                      	ld		r17, X
-0001b0 e028                      	ldi		r18, 8
+0001fd 940e 0227                 	call	GET_INFO
+0001ff 911c                      	ld		r17, X
+000200 e028                      	ldi		r18, 8
                                  send:
-0001b1 0f11                      	lsl		r17
-0001b2 f418                      	brcc	send_low
+000201 0f11                      	lsl		r17
+000202 f418                      	brcc	send_low
                                  send_high:
-0001b3 940e 014c                 	call	SDH
-0001b5 c002                      	rjmp	send_cont
+000203 940e 019c                 	call	SDH
+000205 c002                      	rjmp	send_cont
                                  send_low:
-0001b6 940e 0142                 	call	SDL
+000206 940e 0192                 	call	SDL
                                  send_cont:
-0001b8 952a                      	dec		r18
-0001b9 f7b9                      	brne	send
+000208 952a                      	dec		r18
+000209 f7b9                      	brne	send
                                  
-0001ba 940e 014c                 	call	SDH	;ack
-0001bc 9508                      	ret
+00020a 940e 019c                 	call	SDH	;ack
+00020c 9508                      	ret
                                  
                                  WAIT:				;O(TIME^2)	||	should prob. be renamed
-0001bd 931f                      	push	r17
-0001be 932f                      	push	r18
+00020d 931f                      	push	r17
+00020e 932f                      	push	r18
                                  	
-0001bf e01a                      	ldi		r17, TIME
+00020f e01a                      	ldi		r17, TIME
                                  wait_oloop:
-0001c0 e02a                      	ldi		r18, TIME
+000210 e02a                      	ldi		r18, TIME
                                  wait_iloop:
-0001c1 952a                      	dec		r18
-0001c2 f7f1                      	brne	wait_iloop
+000211 952a                      	dec		r18
+000212 f7f1                      	brne	wait_iloop
                                  	
-0001c3 951a                      	dec		r17
-0001c4 f7d9                      	brne	wait_oloop
+000213 951a                      	dec		r17
+000214 f7d9                      	brne	wait_oloop
                                  
-0001c5 912f                      	pop		r18
-0001c6 911f                      	pop		r17
+000215 912f                      	pop		r18
+000216 911f                      	pop		r17
                                  .include "TWI_GETTERS.asm"
-0001c7 9508                      
-0001c8 e8a3                      	ldi		XL,	LOW(ADDRES)
-0001c9 e0b5                      	ldi		XH,	HIGH(ADDRES)
-0001ca 9508                      	ret
-                                 
-                                 GET_SLA_W:
-0001cb e8a5                      	ldi		XL,	LOW(SLA_W)
-0001cc e0b5                      	ldi		XH,	HIGH(SLA_W)
-0001cd 9508                      	ret
-                                 
-                                 GET_SLA_R:
-0001ce e8a4                      	ldi		XL,	LOW(SLA_R)
-0001cf e0b5                      	ldi		XH,	HIGH(SLA_R)
-0001d0 9508                      	ret
-                                 
-                                 GET_SWITCH_STATE:
-0001d1 e8a7                      	ldi		XL,	LOW(SWITCH_STATE)
-0001d2 e0b5                      	ldi		XH,	HIGH(SWITCH_STATE)
-0001d3 9508                      	ret
-                                 
-                                 GET_DATA:
-0001d4 e8a2                      	ldi		XL,	LOW(DATA)
-0001d5 e0b5                      	ldi		XH,	HIGH(DATA)
-0001d6 9508                      	ret
-                                 
-                                 GET_INFO:
-0001d7 e8a6                      	ldi		XL,	LOW(INFO)
-0001d8 e0b5                      	ldi		XH,	HIGH(INFO)
-                                 .include	"SPEAKER_driver.asm"
-0001d9 9508                      
-0001da e946                      	ldi r20, 3*SOUND_INTERVALL
-                                 SOUND_LOOP:
-0001db 940e 01e0                 	call SOUND_CYCLE
-0001dd 954a                      	dec r20
-0001de f7e1                      	brne SOUND_LOOP
-0001df 9508                      	ret
-                                 
-                                 SOUND_CYCLE:
-0001e0 9a29                      	sbi PORTB, 1
-0001e1 940e 01e7                 	call SOUND_DELAY
-0001e3 9829                      	cbi PORTB, 1
-0001e4 940e 01e7                 	call SOUND_DELAY
-0001e6 9508                      	ret
-                                 
-                                 SOUND_DELAY:
-0001e7 e332                      	ldi r19, SOUND_INTERVALL
-                                 sound_delay_outer:
-0001e8 e654                      	ldi r21, 2*SOUND_INTERVALL
-                                 sound_delay_inner:
-0001e9 955a                      	dec r21
-0001ea f7f1                      	brne sound_delay_inner
-0001eb 953a                      	dec r19
-0001ec f7d9                      	brne sound_delay_outer
-0001ed 9508                      	ret
-                                 
-                                 SPEAKER_INIT:
-0001ee ef0f                      	ldi r16, $FF
-0001ef b904                      	out DDRB, r16
-                                 .include	"DAMX_driver.asm"
-0001f0 9508                      
-0001f1 93af                      	push	XL
-0001f2 93bf                      	push	XH
-0001f3 93cf                      	push	YL
-0001f4 93df                      	push	YH
-0001f5 93ef                      	push	ZL
-0001f6 93ff                      	push	ZH
-0001f7 e001                      	ldi		r16, 1
-0001f8 940e 021b                 	call	GET_DISP_B
-0001fa 940e 021e                 	call	GET_DISP_G
-0001fc 940e 0221                 	call	GET_DISP_R
-                                 dd_loop:
-                                 	
-0001fe 940e 022c                 	call	CLR_DAMX
-                                 
-000200 911d                      	ld		r17, X+ ;BLÅ
-000201 940e 0257                 	call	SPI_SEND
-                                 	
-000203 9119                      	ld		r17, Y+ ;GRÖN
-000204 940e 0257                 	call	SPI_SEND
-                                 	
-000206 9111                      	ld		r17, Z+ ;RÖD
-000207 940e 0257                 	call	SPI_SEND
-                                 
-000209 e011                      	ldi		r17, 1	;Y-kord
-00020a 940e 0224                 	call	LSL_LOOP;
-00020c 9510                      	com		r17		;
-00020d 940e 0257                 	call	SPI_SEND;
-                                 
-00020f 940e 023d                 	call	CLEAR_LATCH
-000211 9503                      	inc		r16
-000212 3009                      	cpi		r16, 9
-000213 f751                      	brne	dd_loop
-                                 
-000214 91ff                      	pop		ZH
-000215 91ef                      	pop		ZL
-000216 91df                      	pop		YH
-000217 91cf                      	pop		YL
-000218 91bf                      	pop		XH
-000219 91af                      	pop		XL
+000217 9508                      
+000218 e8a3                      	ldi		XL,	LOW(ADDRES)
+000219 e0b5                      	ldi		XH,	HIGH(ADDRES)
 00021a 9508                      	ret
                                  
-                                 GET_DISP_B:
-00021b e8ac                      	ldi		XL, LOW(DISP_B)
-00021c e0b5                      	ldi		XH, HIGH(DISP_B)
+                                 GET_SLA_W:
+00021b e8a5                      	ldi		XL,	LOW(SLA_W)
+00021c e0b5                      	ldi		XH,	HIGH(SLA_W)
 00021d 9508                      	ret
                                  
-                                 GET_DISP_G:
-00021e e9cc                      	ldi		YL, LOW(DISP_G)
-00021f e0d5                      	ldi		YH, HIGH(DISP_G)
+                                 GET_SLA_R:
+00021e e8a4                      	ldi		XL,	LOW(SLA_R)
+00021f e0b5                      	ldi		XH,	HIGH(SLA_R)
 000220 9508                      	ret
                                  
-                                 GET_DISP_R:
-000221 e9e4                      	ldi		ZL, LOW(DISP_R)
-000222 e0f5                      	ldi		ZH, HIGH(DISP_R)
+                                 GET_SWITCH_STATE:
+000221 e8a7                      	ldi		XL,	LOW(SWITCH_STATE)
+000222 e0b5                      	ldi		XH,	HIGH(SWITCH_STATE)
 000223 9508                      	ret
                                  
+                                 GET_DATA:
+000224 e8a2                      	ldi		XL,	LOW(DATA)
+000225 e0b5                      	ldi		XH,	HIGH(DATA)
+000226 9508                      	ret
+                                 
+                                 GET_INFO:
+000227 e8a6                      	ldi		XL,	LOW(INFO)
+000228 e0b5                      	ldi		XH,	HIGH(INFO)
+                                 .include	"SPEAKER_driver.asm"
+000229 9508                      
+00022a e946                      	ldi r20, 3*SOUND_INTERVALL
+                                 SOUND_LOOP:
+00022b 940e 0230                 	call SOUND_CYCLE
+00022d 954a                      	dec r20
+00022e f7e1                      	brne SOUND_LOOP
+00022f 9508                      	ret
+                                 
+                                 SOUND_CYCLE:
+000230 9a29                      	sbi PORTB, 1
+000231 940e 0237                 	call SOUND_DELAY
+000233 9829                      	cbi PORTB, 1
+000234 940e 0237                 	call SOUND_DELAY
+000236 9508                      	ret
+                                 
+                                 SOUND_DELAY:
+000237 e332                      	ldi r19, SOUND_INTERVALL
+                                 sound_delay_outer:
+000238 e654                      	ldi r21, 2*SOUND_INTERVALL
+                                 sound_delay_inner:
+000239 955a                      	dec r21
+00023a f7f1                      	brne sound_delay_inner
+00023b 953a                      	dec r19
+00023c f7d9                      	brne sound_delay_outer
+00023d 9508                      	ret
+                                 
+                                 SPEAKER_INIT:
+00023e ef0f                      	ldi r16, $FF
+00023f b904                      	out DDRB, r16
+                                 .include	"DAMX_driver.asm"
+000240 9508                      
+000241 93af                      	push	XL
+000242 93bf                      	push	XH
+000243 93cf                      	push	YL
+000244 93df                      	push	YH
+000245 93ef                      	push	ZL
+000246 93ff                      	push	ZH
+000247 e001                      	ldi		r16, 1
+000248 940e 026b                 	call	GET_DISP_B
+00024a 940e 026e                 	call	GET_DISP_G
+00024c 940e 0271                 	call	GET_DISP_R
+                                 dd_loop:
+                                 	
+00024e 940e 027c                 	call	CLR_DAMX
+                                 
+000250 911d                      	ld		r17, X+ ;BLÅ
+000251 940e 02a7                 	call	SPI_SEND
+                                 	
+000253 9119                      	ld		r17, Y+ ;GRÖN
+000254 940e 02a7                 	call	SPI_SEND
+                                 	
+000256 9111                      	ld		r17, Z+ ;RÖD
+000257 940e 02a7                 	call	SPI_SEND
+                                 
+000259 e011                      	ldi		r17, 1	;Y-kord
+00025a 940e 0274                 	call	LSL_LOOP;
+00025c 9510                      	com		r17		;
+00025d 940e 02a7                 	call	SPI_SEND;
+                                 
+00025f 940e 028d                 	call	CLEAR_LATCH
+000261 9503                      	inc		r16
+000262 3009                      	cpi		r16, 9
+000263 f751                      	brne	dd_loop
+                                 
+000264 91ff                      	pop		ZH
+000265 91ef                      	pop		ZL
+000266 91df                      	pop		YH
+000267 91cf                      	pop		YL
+000268 91bf                      	pop		XH
+000269 91af                      	pop		XL
+00026a 9508                      	ret
+                                 
+                                 GET_DISP_B:
+00026b e8ac                      	ldi		XL, LOW(DISP_B)
+00026c e0b5                      	ldi		XH, HIGH(DISP_B)
+00026d 9508                      	ret
+                                 
+                                 GET_DISP_G:
+00026e e9cc                      	ldi		YL, LOW(DISP_G)
+00026f e0d5                      	ldi		YH, HIGH(DISP_G)
+000270 9508                      	ret
+                                 
+                                 GET_DISP_R:
+000271 e9e4                      	ldi		ZL, LOW(DISP_R)
+000272 e0f5                      	ldi		ZH, HIGH(DISP_R)
+000273 9508                      	ret
+                                 
                                  LSL_LOOP:
-000224 2f20                      	mov		r18, r16
-000225 952a                      	dec		r18
+000274 2f20                      	mov		r18, r16
+000275 952a                      	dec		r18
                                  inner_lsl_loop:
-000226 f021                      	breq	done_lsl_loop
-000227 0f11                      	lsl		r17
-000228 952a                      	dec		r18
-000229 940c 0226                 	jmp		inner_lsl_loop
+000276 f021                      	breq	done_lsl_loop
+000277 0f11                      	lsl		r17
+000278 952a                      	dec		r18
+000279 940c 0276                 	jmp		inner_lsl_loop
                                  done_lsl_loop:
-00022b 9508                      	ret
+00027b 9508                      	ret
                                  
                                  CLR_DAMX:
-00022c e010                      	ldi		r17, 0x00  
-00022d 940e 0257                 	call	SPI_SEND
-00022f e010                      	ldi		r17, 0b00  
-000230 940e 0257                 	call	SPI_SEND
-000232 e010                      	ldi		r17, 0b00
-000233 940e 0257                 	call	SPI_SEND
-000235 ef1f                      	ldi		r17, 0xff   
-000236 940e 0257                 	call	SPI_SEND
-000238 940e 0258                 	call	WAIT_SEND
-00023a 940e 023d                 	call	CLEAR_LATCH
-00023c 9508                      	ret
+00027c e010                      	ldi		r17, 0x00  
+00027d 940e 02a7                 	call	SPI_SEND
+00027f e010                      	ldi		r17, 0b00  
+000280 940e 02a7                 	call	SPI_SEND
+000282 e010                      	ldi		r17, 0b00
+000283 940e 02a7                 	call	SPI_SEND
+000285 ef1f                      	ldi		r17, 0xff   
+000286 940e 02a7                 	call	SPI_SEND
+000288 940e 02a8                 	call	WAIT_SEND
+00028a 940e 028d                 	call	CLEAR_LATCH
+00028c 9508                      	ret
                                  	
                                  CLEAR_LATCH:
-00023d 9a2a                      	sbi		PORTB, 2
-00023e 982a                      	cbi		PORTB, 2
-00023f 940e 0258                 	call	WAIT_SEND
-000241 9508                      	ret
+00028d 9a2a                      	sbi		PORTB, 2
+00028e 982a                      	cbi		PORTB, 2
+00028f 940e 02a8                 	call	WAIT_SEND
+000291 9508                      	ret
                                  
                                  CLEAR_VMEM:
-000242 93af                      	push	XL
-000243 93bf                      	push	XH
-000244 e0b5                      	ldi		XH, HIGH(DISP_B)
-000245 e8ac                      	ldi		XL, LOW(DISP_B)
-000246 2711                      	clr		r17
-000247 e109                      	ldi		r16, 25
+000292 93af                      	push	XL
+000293 93bf                      	push	XH
+000294 e0b5                      	ldi		XH, HIGH(DISP_B)
+000295 e8ac                      	ldi		XL, LOW(DISP_B)
+000296 2711                      	clr		r17
+000297 e109                      	ldi		r16, 25
                                  inner_clr_vmem:
-000248 950a                      	dec		r16
-000249 f019                      	breq	done_clr_vmem
-00024a 931d                      	st		X+, r17
-00024b 940c 0248                 	jmp		inner_clr_vmem
+000298 950a                      	dec		r16
+000299 f019                      	breq	done_clr_vmem
+00029a 931d                      	st		X+, r17
+00029b 940c 0298                 	jmp		inner_clr_vmem
                                  done_clr_vmem:
-00024d 91bf                      	pop		XH
-00024e 91af                      	pop		XL
-00024f 9508                      	ret
+00029d 91bf                      	pop		XH
+00029e 91af                      	pop		XL
+00029f 9508                      	ret
                                  
                                  SPI_MASTERINIT:
-000250 940e 0242                 	call	CLEAR_VMEM
-000252 e21c                      	ldi		r17, (1<<PB3) | (1<<PB5) | (1<<PB2)
-000253 b914                      	out		DDRB, r17
-000254 e511                      	ldi		r17, (1<<SPE) | (1<<MSTR) | (1<<SPR0)
-000255 bd1c                      	out		SPCR, r17
-000256 9508                      	ret
+0002a0 940e 0292                 	call	CLEAR_VMEM
+0002a2 e21c                      	ldi		r17, (1<<PB3) | (1<<PB5) | (1<<PB2)
+0002a3 b914                      	out		DDRB, r17
+0002a4 e511                      	ldi		r17, (1<<SPE) | (1<<MSTR) | (1<<SPR0)
+0002a5 bd1c                      	out		SPCR, r17
+0002a6 9508                      	ret
                                  
                                  SPI_SEND:
-000257 bd1e                      	out		SPDR, r17  ; Skickar ut data seriellt, bit fr bit (SPDR = SPI-data register)
+0002a7 bd1e                      	out		SPDR, r17  ; Skickar ut data seriellt, bit fr bit (SPDR = SPI-data register)
                                  WAIT_SEND:
-000258 b51d                      	in		r17, SPSR   ;  ls in frn SPI-status register
-000259 ff17                      	sbrs	r17, SPIF ; kolla om 7:e biten r set (en 1:a), flagga fr processens status
-00025a cffd                      	rjmp	WAIT_SEND
-00025b 9508                      	ret
+0002a8 b51d                      	in		r17, SPSR   ;  ls in frn SPI-status register
+0002a9 ff17                      	sbrs	r17, SPIF ; kolla om 7:e biten r set (en 1:a), flagga fr processens status
+0002aa cffd                      	rjmp	WAIT_SEND
+0002ab 9508                      	ret
                                  
                                  .include	"GETTERS.asm"
                                  
@@ -1772,39 +1883,39 @@ counted separately from r26..r31 here.
 .dseg memory usage only counts static data declared with .byte
 
 "ATmega328P" register use summary:
-x  :  32 y  :   2 z  :  12 r0 :   0 r1 :   0 r2 :   0 r3 :   0 r4 :   0 
+x  :  38 y  :   2 z  :  12 r0 :   0 r1 :   0 r2 :   0 r3 :   0 r4 :   0 
 r5 :   0 r6 :   0 r7 :   0 r8 :   0 r9 :   0 r10:   0 r11:   0 r12:   0 
-r13:   0 r14:   0 r15:   0 r16: 103 r17:  41 r18:  20 r19:   2 r20:  12 
-r21:   2 r22:   2 r23:   2 r24:   0 r25:   0 r26:  25 r27:  22 r28:   6 
+r13:   0 r14:   0 r15:   0 r16: 113 r17:  51 r18:  31 r19:   4 r20:  12 
+r21:   2 r22:   2 r23:   2 r24:   0 r25:   0 r26:  29 r27:  22 r28:   8 
 r29:   6 r30:  23 r31:  22 
 Registers used: 17 out of 35 (48.6%)
 
 "ATmega328P" instruction use summary:
 .lds  :   0 .sts  :   0 adc   :   5 add   :   5 adiw  :   0 and   :   0 
-andi  :   4 asr   :   0 bclr  :   0 bld   :   1 brbc  :   0 brbs  :   0 
-brcc  :   1 brcs  :   0 break :   0 breq  :   5 brge  :   0 brhc  :   0 
-brhs  :   0 brid  :   0 brie  :   0 brlo  :   0 brlt  :   0 brmi  :   0 
-brne  :   7 brpl  :   0 brsh  :   0 brtc  :   0 brts  :   0 brvc  :   0 
-brvs  :   0 bset  :   0 bst   :   1 call  : 102 cbi   :   8 cbr   :   0 
+andi  :   5 asr   :   0 bclr  :   0 bld   :   1 brbc  :   0 brbs  :   0 
+brcc  :   1 brcs  :   0 break :   0 breq  :  13 brge  :   0 brhc  :   0 
+brhs  :   0 brid  :   0 brie  :   0 brlo  :   1 brlt  :   0 brmi  :   0 
+brne  :  10 brpl  :   0 brsh  :   0 brtc  :   0 brts  :   0 brvc  :   0 
+brvs  :   0 bset  :   0 bst   :   1 call  : 108 cbi   :   8 cbr   :   0 
 clc   :   0 clh   :   0 cli   :   0 cln   :   0 clr   :   9 cls   :   0 
-clt   :   0 clv   :   0 clz   :   0 com   :   1 cp    :   1 cpc   :   0 
-cpi   :   2 cpse  :   0 dec   :  13 eor   :   0 fmul  :   0 fmuls :   0 
-fmulsu:   0 icall :   0 ijmp  :   0 in    :   2 inc   :   1 jmp   :   4 
-ld    :  15 ldd   :   0 ldi   :  74 lds   :  16 lpm   :   4 lsl   :   9 
+clt   :   0 clv   :   0 clz   :   0 com   :   1 cp    :   2 cpc   :   0 
+cpi   :  10 cpse  :   0 dec   :  19 eor   :   0 fmul  :   0 fmuls :   0 
+fmulsu:   0 icall :   0 ijmp  :   0 in    :   2 inc   :   5 jmp   :   4 
+ld    :  19 ldd   :   0 ldi   :  80 lds   :  21 lpm   :   4 lsl   :   9 
 lsr   :   4 mov   :   5 movw  :   1 mul   :   0 muls  :   0 mulsu :   0 
 neg   :   0 nop   :   0 or    :   4 ori   :   4 out   :   6 pop   :  24 
-push  :  24 rcall :   0 ret   :  55 reti  :   0 rjmp  :   7 rol   :   0 
+push  :  24 rcall :   0 ret   :  58 reti  :   0 rjmp  :  16 rol   :   0 
 ror   :   0 sbc   :   0 sbci  :   0 sbi   :   9 sbic  :   0 sbis  :   0 
 sbiw  :   0 sbr   :   0 sbrc  :   1 sbrs  :   1 sec   :   0 seh   :   0 
 sei   :   0 sen   :   0 ser   :   0 ses   :   0 set   :   0 sev   :   0 
-sez   :   0 sleep :   0 spm   :   0 st    :  27 std   :   0 sts   :   7 
+sez   :   0 sleep :   0 spm   :   0 st    :  29 std   :   0 sts   :   8 
 sub   :   0 subi  :   0 swap  :   0 tst   :   0 wdr   :   0 
-Instructions used: 38 out of 113 (33.6%)
+Instructions used: 39 out of 113 (34.5%)
 
 "ATmega328P" memory use summary [bytes]:
 Segment   Begin    End      Code   Data   Used    Size   Use%
 ---------------------------------------------------------------
-[.cseg] 0x000000 0x0004b8   1192     16   1208   32768   3.7%
+[.cseg] 0x000000 0x000558   1352     16   1368   32768   4.2%
 [.dseg] 0x000100 0x0005a4      0    167    167    2048   8.2%
 [.eseg] 0x000000 0x000000      0      0      0    1024   0.0%
 
