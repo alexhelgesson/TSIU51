@@ -75,23 +75,23 @@ LOAD_SEG_POINTER:
 	
 DECODE:
 	;decodes left value
-	lds		r22, LEFT_VALUE
+	lds		r16, LEFT_VALUE
 	call	LOAD_SEG_POINTER
-	add		ZL, r22
-	clr		r22
-	adc		ZH, r22
+	add		ZL, r16
+	clr		r16
+	adc		ZH, r16
 	call	GET_LEFT_VALUE
-	lpm		r22, Z
-	st		x, r22
+	lpm		r16, Z
+	st		x, r16
 	;decode right value
-	lds		r22, RIGHT_VALUE
+	lds		r16, RIGHT_VALUE
 	call	LOAD_SEG_POINTER
-	add		ZL, r22
-	clr		r22
-	adc		ZH, r22
+	add		ZL, r16
+	clr		r16
+	adc		ZH, r16
 	call	GET_RIGHT_VALUE
-	lpm		r16, z
-	st		x, r16 
+	lpm		r17, z
+	st		x, r17 
 	ret
 	
 ;includes

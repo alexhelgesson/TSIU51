@@ -1,18 +1,30 @@
 <ASSEMBLER_INFO>
  <VERSION>2.2.7</VERSION>
  <DEVICE>"ATmega328P"</DEVICE>
+<<<<<<< HEAD
  <WORKING_DIR>X:\kurser\TSIU51\project\proj\Damatrix\Damatrix\Debug</WORKING_DIR>
+=======
+ <WORKING_DIR>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\Debug</WORKING_DIR>
+>>>>>>> 6e13310f9f9e4db0b488f8b0f9f99f48f791c610
  <INCLUDE_PATH>
   <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc</DIR>
   <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
   <DIR></DIR>
  </INCLUDE_PATH>
+<<<<<<< HEAD
  <SOURCE_FILE>X:\kurser\TSIU51\project\proj\Damatrix\Damatrix\main.asm</SOURCE_FILE>
+=======
+ <SOURCE_FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</SOURCE_FILE>
+>>>>>>> 6e13310f9f9e4db0b488f8b0f9f99f48f791c610
  <INCLUDED_FILES>
   <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.3.300\avrasm\inc\m328pdef.inc</FILE>
  </INCLUDED_FILES>
  <OBJECT_FILES>
+<<<<<<< HEAD
   <FILE>X:\kurser\TSIU51\project\proj\Damatrix\Damatrix\Debug\Damatrix.obj</FILE>
+=======
+  <FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\Debug\Damatrix.obj</FILE>
+>>>>>>> 6e13310f9f9e4db0b488f8b0f9f99f48f791c610
  </OBJECT_FILES>
  <HEX_FILES>
   <FILE>Damatrix.hex</FILE>
@@ -22,6 +34,7 @@
   <FILE>Damatrix.lss</FILE>
  </OUTPUT_FILES>
  <LABELS>
+<<<<<<< HEAD
   <INIT><FILE>X:\kurser\TSIU51\project\proj\Damatrix\Damatrix\main.asm</FILE><LINE>7</LINE></INIT>
   <SPI_MASTERINIT><FILE>X:\kurser\TSIU51\project\proj\Damatrix\Damatrix\main.asm</FILE><LINE>48</LINE></SPI_MASTERINIT>
   <MAIN><FILE>X:\kurser\TSIU51\project\proj\Damatrix\Damatrix\main.asm</FILE><LINE>13</LINE></MAIN>
@@ -30,5 +43,28 @@
   <WAIT_SEND><FILE>X:\kurser\TSIU51\project\proj\Damatrix\Damatrix\main.asm</FILE><LINE>56</LINE></WAIT_SEND>
   <DELAY><FILE>X:\kurser\TSIU51\project\proj\Damatrix\Damatrix\main.asm</FILE><LINE>62</LINE></DELAY>
   <DELAY_LOOP><FILE>X:\kurser\TSIU51\project\proj\Damatrix\Damatrix\main.asm</FILE><LINE>65</LINE></DELAY_LOOP>
+=======
+  <DISP_B><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>9</LINE></DISP_B>
+  <DISP_R><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>10</LINE></DISP_R>
+  <DISP_G><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>11</LINE></DISP_G>
+  <INIT><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>20</LINE></INIT>
+  <SPI_MASTERINIT><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>168</LINE></SPI_MASTERINIT>
+  <MAIN><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>26</LINE></MAIN>
+  <CLEAR_VMEM><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>121</LINE></CLEAR_VMEM>
+  <DISPLAY_DAMX><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>47</LINE></DISPLAY_DAMX>
+  <nain><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>43</LINE></nain>
+  <CLR_DAMX><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>102</LINE></CLR_DAMX>
+  <GET_DISP_B><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>77</LINE></GET_DISP_B>
+  <GET_DISP_R><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>82</LINE></GET_DISP_R>
+  <GET_DISP_G><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>87</LINE></GET_DISP_G>
+  <dd_loop><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>53</LINE></dd_loop>
+  <SPI_SEND><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>175</LINE></SPI_SEND>
+  <LSL_LOOP><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>93</LINE></LSL_LOOP>
+  <CLEAR_LATCH><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>115</LINE></CLEAR_LATCH>
+  <inner_lsl_loop><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>96</LINE></inner_lsl_loop>
+  <WAIT_SEND><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>177</LINE></WAIT_SEND>
+  <inner><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>126</LINE></inner>
+  <DISPLAY_PLAYER><FILE>\\ad.liu.se\home\andgu285\Desktop\mikrodator\proj\Damatrix\Damatrix\main.asm</FILE><LINE>133</LINE></DISPLAY_PLAYER>
+>>>>>>> 6e13310f9f9e4db0b488f8b0f9f99f48f791c610
  </LABELS>
 </ASSEMBLER_INFO>

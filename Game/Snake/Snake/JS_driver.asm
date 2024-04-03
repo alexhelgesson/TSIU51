@@ -15,6 +15,13 @@ JOY_INIT:
 	ret
 
 READ_JOY_L:
+	push	XL
+	push	XH
+	push	YL
+	push	YH
+	push	ZL
+	push	ZH
+
 	lds		r16, ADMUX
 	andi	r16, 0xf0
 	;			  -----------------PC2-----------------
@@ -35,6 +42,12 @@ READ_JOY_L:
 	call	GET_JOY_L_V
 	st		X, r16
 
+	pop		ZH
+	pop		ZL
+	pop		YH
+	pop		YL
+	pop		XH
+	pop		XL
 	ret
 
 START_ADC:
