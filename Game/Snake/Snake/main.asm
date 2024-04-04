@@ -3,19 +3,13 @@
 	.equ	down		=	1
 	.equ	left		=	2
 	.equ	up			=	3
-	.equ	SNAKEBODY	=	$0500
+	.equ	SNAKEBODY	=	$0200
 
 	.include	"SEGMENTDISP_driver_constants.asm"
 	.include	"SPEAKER_driver_constants.asm"
 	.include	"DAMX_driver_constants.asm"
 
 ;macros
-	.macro	ld_disp_to_Z
-		call	POS_TO_VRAM
-		ld		r18, Z
-		or		r18, r17		
-		st		Z, r18
-	.endmacro	
 
 ;variables
 	.dseg
@@ -23,13 +17,11 @@
 	SNAKE_DIR:		.byte	1	;0=right, 1=down, 2=left, 3=up
 	APPLE_POS_X:	.byte	1	;Apple pos on map
 	APPLE_POS_Y:	.byte	1	;Apple pos on map
-
-	.org	SNAKEBODY
-	SNAKE:			.byte	128
-
 	.include	"JS_driver_variabels.asm"
 	.include	"SEGMENTDISP_driver_variables.asm"
 	.include	"DAMX_driver_variabels.asm"
+	.org	SNAKEBODY
+	SNAKE:			.byte	128
 
 ;codesegment
 	.cseg
@@ -49,11 +41,13 @@ BEGIN:
 	call	HW_INIT
 	call	SW_INIT
 
-	//rjmp	GAME_LOOP
+	call	DISPLAY_ALL
+	rjmp	GAME_LOOP
 
 	rjmp	TEST
 
 HW_INIT:
+	
 	call	JOY_INIT
 	call	SPEAKER_INIT
 	call	SPI_MASTERINIT
@@ -90,6 +84,9 @@ SOFT_START:
 	sts		APPLE_POS_X, r16
 	ldi		r16, 3
 	sts		APPLE_POS_Y, r16
+
+	ldi		r16, right
+	sts		SNAKE_DIR, r16
 	ret	
 
 
@@ -97,7 +94,7 @@ GAME_LOOP:
 	//CHECK IF SNAKE LENGHT 64, if so reset
 	call	SET_DIR
 	call	MOVE_SNAKE_HEAD
-	ld		r16, X+
+	/*ld		r16, X+
 	lds		r17, APPLE_POS_Y
 	cp		r16, r17
 	brne	no_same
@@ -109,15 +106,31 @@ x_same:
 	//call	NEW_APPLE	//remove apple spawn new apple
 	//call	INC_SCORE	//+1 score
 	call	SOUND
-	rjmp	check_done
+	rjmp	check_done*/
 no_same:
-	inc		YL	//tail_ptr + 1
-	inc		YL
+	call	MOVE_SNAKE_TAIL
 check_done:
-	dec		XL
+	//dec		XL
 	call	DISPLAY_ALL
 	//call	DISPLAY_SCORE
 	call	GAME_DELAY	//wait rutine so game dont go brrrrr
+	
+	call	DISPLAY_ALL
+	call	GAME_DELAY
+	call	DISPLAY_ALL
+	call	GAME_DELAY
+	call	DISPLAY_ALL
+	call	GAME_DELAY
+	call	DISPLAY_ALL
+	call	GAME_DELAY  
+	call	DISPLAY_ALL
+	call	GAME_DELAY
+	call	DISPLAY_ALL
+	call	GAME_DELAY
+	call	DISPLAY_ALL
+	call	GAME_DELAY
+	call	DISPLAY_ALL
+	call	GAME_DELAY 
 	rjmp	GAME_LOOP
 
 DISPLAY_ALL:
@@ -130,7 +143,7 @@ display_apple:
 	clr		r16
 	adc		ZH, r16
 	lds		r16, APPLE_POS_X
-	ld_disp_to_Z
+	call	LD_DISP_TO_Z
 
 	movw	Z, Y
 display_snake_body:
@@ -151,9 +164,10 @@ display_snake_body:
 	push	ZH
 	mov		ZL, r22
 	mov		ZH, r23
-	ld_disp_to_z
+	call	LD_DISP_TO_Z
 	pop		ZH
 	pop		ZL
+	andi	ZL, $7F
 	cp		ZL, XL
 	breq	display_snake_head
 	rjmp	display_snake_body
@@ -166,9 +180,16 @@ display_snake_head:
 	adc		ZH, r16
 	ld		r16, X
 	dec		XL
-	ld_disp_to_Z
+	call	LD_DISP_TO_Z
 
 	call	DISPLAY_DAMX
+	ret
+
+LD_DISP_TO_Z:
+	call	POS_TO_VRAM
+	ld		r18, Z
+	or		r18, r17		
+	st		Z, r18
 	ret
 
 POS_TO_VRAM:
@@ -215,8 +236,8 @@ return:
 MOVE_SNAKE_HEAD:
 	ld		r16, X+
 	ld		r17, X+
-	cpi		XL, $80
-	brlo	new_head_pos
+	//cpi		XL, $80
+	//brlo	new_head_pos
 reset_head:
 	andi	XL, $7F
 new_head_pos:
@@ -228,20 +249,70 @@ new_head_pos:
 	cpi		r18, left
 	breq	head_left
 head_right:
+	cpi		r17, 0
+	breq	head_moved
 	dec		r17
 	rjmp	head_moved
 head_up:
+	cpi		r16, 0
+	breq	head_moved
 	dec		r16
 	rjmp	head_moved
 head_down:
+	cpi		r16, 7
+	breq	head_moved
 	inc		r16
 	rjmp	head_moved
 head_left:
+	cpi		r17, 7
+	breq	head_moved
 	inc		r17
 head_moved:
 	st		X+, r16
 	st		X, r17
 	dec		XL
+	ret
+
+MOVE_SNAKE_TAIL:
+	ld		r16, X+
+	ld		r17, X
+	lds		r18, SNAKE_DIR
+	dec		XL
+check_head_stop:
+	cpi		r17, 0		//right bounds
+	breq	right_bounds
+	cpi		r16, 0		//up bounds
+	breq	up_bounds
+	cpi		r16, 7		//down bounds
+	breq	down_bounds
+	cpi		r17, 7		//left bounds
+	breq	left_bounds
+move_tail:
+	//cpi		YL, $80
+	//brlo	new_tail_pos
+reset_tail:
+	andi	YL, $7F
+new_tail_pos:
+	inc		YL
+	inc		YL
+	rjmp	tail_moved
+right_bounds:
+	cpi		r18, right
+	brne	new_tail_pos
+	rjmp	tail_moved	
+up_bounds:
+	cpi		r18, up
+	brne	new_tail_pos
+	rjmp	tail_moved	
+down_bounds:
+	cpi		r18, down
+	brne	new_tail_pos
+	rjmp	tail_moved	
+left_bounds:
+	cpi		r18, left
+	brne	new_tail_pos
+	rjmp	tail_moved	
+tail_moved:
 	ret
 
 GAME_DELAY:
@@ -250,9 +321,9 @@ GAME_DELAY:
 game_delay_inner:
     dec		r19 
     brne	game_delay_inner 
-    dec		r18 
-    brne	game_delay_inner 
-    ret           
+    dec		r18
+    brne	game_delay_inner
+    ret   
 
 TEST:
 	call	SOUND
