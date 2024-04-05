@@ -38,9 +38,10 @@
   <FILE>Snake.lss</FILE>
  </OUTPUT_FILES>
  <LABELS>
-  <SNAKE_DIR><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>17</LINE></SNAKE_DIR>
-  <APPLE_POS_X><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>18</LINE></APPLE_POS_X>
-  <APPLE_POS_Y><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>19</LINE></APPLE_POS_Y>
+  <SNAKE_DIR><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>25</LINE></SNAKE_DIR>
+  <APPLE_POS_X><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>26</LINE></APPLE_POS_X>
+  <APPLE_POS_Y><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>27</LINE></APPLE_POS_Y>
+  <SEED><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>28</LINE></SEED>
   <JOY_L_V><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver_variabels.asm</FILE><LINE>1</LINE></JOY_L_V>
   <JOY_L_H><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver_variabels.asm</FILE><LINE>2</LINE></JOY_L_H>
   <DATA><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\TWI_DRIVER_VARIABLES.asm</FILE><LINE>2</LINE></DATA>
@@ -56,59 +57,62 @@
   <DISP_B><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\DAMX_driver_variabels.asm</FILE><LINE>1</LINE></DISP_B>
   <DISP_R><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\DAMX_driver_variabels.asm</FILE><LINE>2</LINE></DISP_R>
   <DISP_G><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\DAMX_driver_variabels.asm</FILE><LINE>3</LINE></DISP_G>
-  <SNAKE><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>24</LINE></SNAKE>
-  <BEGIN><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>35</LINE></BEGIN>
-  <HW_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>49</LINE></HW_INIT>
-  <SW_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>57</LINE></SW_INIT>
-  <DISPLAY_ALL><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>136</LINE></DISPLAY_ALL>
-  <GAME_LOOP><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>93</LINE></GAME_LOOP>
-  <TEST><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>328</LINE></TEST>
+  <SNAKE><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>33</LINE></SNAKE>
+  <BEGIN><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>48</LINE></BEGIN>
+  <INTR_SEED><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>117</LINE></INTR_SEED>
+  <INTR_FRAME><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>106</LINE></INTR_FRAME>
+  <HW_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>63</LINE></HW_INIT>
+  <SW_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>71</LINE></SW_INIT>
+  <INTERUPT_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>360</LINE></INTERUPT_INIT>
+  <DISPLAY_ALL><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>168</LINE></DISPLAY_ALL>
+  <GAME_LOOP><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>125</LINE></GAME_LOOP>
+  <TEST><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>384</LINE></TEST>
   <JOY_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>3</LINE></JOY_INIT>
   <SPEAKER_INIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>27</LINE></SPEAKER_INIT>
   <SPI_MASTERINIT><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>105</LINE></SPI_MASTERINIT>
-  <SOFT_START><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>61</LINE></SOFT_START>
-  <SET_DIR><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>206</LINE></SET_DIR>
-  <MOVE_SNAKE_HEAD><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>236</LINE></MOVE_SNAKE_HEAD>
-  <no_same><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>110</LINE></no_same>
-  <MOVE_SNAKE_TAIL><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>276</LINE></MOVE_SNAKE_TAIL>
-  <check_done><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>112</LINE></check_done>
-  <GAME_DELAY><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>318</LINE></GAME_DELAY>
+  <SOFT_START><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>75</LINE></SOFT_START>
+  <SET_DIR><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>238</LINE></SET_DIR>
+  <MOVE_SNAKE_HEAD><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>268</LINE></MOVE_SNAKE_HEAD>
+  <no_same><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>142</LINE></no_same>
+  <MOVE_SNAKE_TAIL><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>308</LINE></MOVE_SNAKE_TAIL>
+  <check_done><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>144</LINE></check_done>
+  <GAME_DELAY><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>350</LINE></GAME_DELAY>
   <CLEAR_VMEM><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>88</LINE></CLEAR_VMEM>
-  <display_apple><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>138</LINE></display_apple>
-  <LD_DISP_TO_Z><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>188</LINE></LD_DISP_TO_Z>
-  <display_snake_body><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>149</LINE></display_snake_body>
-  <display_snake_head><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>174</LINE></display_snake_head>
+  <display_apple><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>170</LINE></display_apple>
+  <LD_DISP_TO_Z><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>220</LINE></LD_DISP_TO_Z>
+  <display_snake_body><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>181</LINE></display_snake_body>
+  <display_snake_head><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>206</LINE></display_snake_head>
   <DISPLAY_DAMX><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>1</LINE></DISPLAY_DAMX>
-  <POS_TO_VRAM><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>195</LINE></POS_TO_VRAM>
-  <pos_x_to_vram_loop><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>197</LINE></pos_x_to_vram_loop>
-  <pos_to_vram_done><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>203</LINE></pos_to_vram_done>
+  <POS_TO_VRAM><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>227</LINE></POS_TO_VRAM>
+  <pos_x_to_vram_loop><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>229</LINE></pos_x_to_vram_loop>
+  <pos_to_vram_done><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>235</LINE></pos_to_vram_done>
   <READ_JOY_L><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>17</LINE></READ_JOY_L>
-  <horizontal><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>210</LINE></horizontal>
-  <set_dir_left><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>220</LINE></set_dir_left>
-  <set_dir_right><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>223</LINE></set_dir_right>
-  <set_dir_down><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>226</LINE></set_dir_down>
-  <set_dir_up><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>229</LINE></set_dir_up>
-  <return><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>233</LINE></return>
-  <store_dir><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>231</LINE></store_dir>
-  <reset_head><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>241</LINE></reset_head>
-  <new_head_pos><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>243</LINE></new_head_pos>
-  <head_up><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>256</LINE></head_up>
-  <head_down><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>261</LINE></head_down>
-  <head_left><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>266</LINE></head_left>
-  <head_right><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>251</LINE></head_right>
-  <head_moved><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>270</LINE></head_moved>
-  <check_head_stop><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>281</LINE></check_head_stop>
-  <right_bounds><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>299</LINE></right_bounds>
-  <up_bounds><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>303</LINE></up_bounds>
-  <down_bounds><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>307</LINE></down_bounds>
-  <left_bounds><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>311</LINE></left_bounds>
-  <move_tail><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>290</LINE></move_tail>
-  <reset_tail><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>293</LINE></reset_tail>
-  <new_tail_pos><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>295</LINE></new_tail_pos>
-  <tail_moved><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>315</LINE></tail_moved>
-  <game_delay_inner><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>321</LINE></game_delay_inner>
+  <horizontal><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>242</LINE></horizontal>
+  <set_dir_left><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>252</LINE></set_dir_left>
+  <set_dir_right><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>255</LINE></set_dir_right>
+  <set_dir_down><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>258</LINE></set_dir_down>
+  <set_dir_up><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>261</LINE></set_dir_up>
+  <return><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>265</LINE></return>
+  <store_dir><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>263</LINE></store_dir>
+  <reset_head><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>273</LINE></reset_head>
+  <new_head_pos><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>275</LINE></new_head_pos>
+  <head_up><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>288</LINE></head_up>
+  <head_down><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>293</LINE></head_down>
+  <head_left><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>298</LINE></head_left>
+  <head_right><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>283</LINE></head_right>
+  <head_moved><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>302</LINE></head_moved>
+  <check_head_stop><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>313</LINE></check_head_stop>
+  <right_bounds><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>331</LINE></right_bounds>
+  <up_bounds><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>335</LINE></up_bounds>
+  <down_bounds><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>339</LINE></down_bounds>
+  <left_bounds><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>343</LINE></left_bounds>
+  <move_tail><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>322</LINE></move_tail>
+  <reset_tail><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>325</LINE></reset_tail>
+  <new_tail_pos><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>327</LINE></new_tail_pos>
+  <tail_moved><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>347</LINE></tail_moved>
+  <game_delay_inner><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>353</LINE></game_delay_inner>
   <SOUND><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>1</LINE></SOUND>
-  <endtest><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>330</LINE></endtest>
+  <endtest><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\main.asm</FILE><LINE>386</LINE></endtest>
   <GET_NUMBER_TO_DISPLAY><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>32</LINE></GET_NUMBER_TO_DISPLAY>
   <WRITE_TO_7SEG><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>5</LINE></WRITE_TO_7SEG>
   <START_ADC><FILE>X:\kurser\TSIU51\project\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>53</LINE></START_ADC>

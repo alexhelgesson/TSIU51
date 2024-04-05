@@ -4,12 +4,21 @@
 	.equ	left		=	2
 	.equ	up			=	3
 	.equ	SNAKEBODY	=	$0200
+	.equ	F_CPU		=   16000000
 
 	.include	"SEGMENTDISP_driver_constants.asm"
 	.include	"SPEAKER_driver_constants.asm"
 	.include	"DAMX_driver_constants.asm"
 
 ;macros
+	.macro	inc_seed
+		lds		r16, SEED
+		ldi		r17, $03
+		adc		r16, r17
+		andi	r16, $77
+		sts		SEED, r16
+	.endmacro
+		
 
 ;variables
 	.dseg
@@ -17,6 +26,7 @@
 	SNAKE_DIR:		.byte	1	;0=right, 1=down, 2=left, 3=up
 	APPLE_POS_X:	.byte	1	;Apple pos on map
 	APPLE_POS_Y:	.byte	1	;Apple pos on map
+	SEED:			.byte	1	;apple spawn
 	.include	"JS_driver_variabels.asm"
 	.include	"SEGMENTDISP_driver_variables.asm"
 	.include	"DAMX_driver_variabels.asm"
@@ -27,6 +37,10 @@
 	.cseg
 	.org	$0
 	jmp		BEGIN
+	.org	OVF2addr
+	jmp		INTR_SEED
+	.org	OVF1addr
+	jmp		INTR_FRAME
 	
 	;tables
 
@@ -40,6 +54,7 @@ BEGIN:
 
 	call	HW_INIT
 	call	SW_INIT
+	call	INTERUPT_INIT
 
 	call	DISPLAY_ALL
 	rjmp	GAME_LOOP
@@ -89,6 +104,24 @@ SOFT_START:
 	sts		SNAKE_DIR, r16
 	ret	
 
+INTR_FRAME:
+	call	DISPLAY_ALL
+	inc_seed
+	ldi		r16, $12
+	sts		TCNT1L, r16
+	ldi		r16, $7A
+	sts		TCNT1H, r16
+	ldi		r16, (1 << TOIE1)
+	sts		TIMSK1, r16
+	reti
+
+INTR_SEED:
+	inc_seed
+	ldi		r16, $12
+	sts		TCNT2, r16
+	ldi		r16, (1 << TOIE2)
+	sts		TIMSK2, r16
+	reti
 
 GAME_LOOP:
 	//CHECK IF SNAKE LENGHT 64, if so reset
@@ -111,25 +144,15 @@ no_same:
 	call	MOVE_SNAKE_TAIL
 check_done:
 	//dec		XL
-	call	DISPLAY_ALL
 	//call	DISPLAY_SCORE
 	call	GAME_DELAY	//wait rutine so game dont go brrrrr
-	
-	call	DISPLAY_ALL
 	call	GAME_DELAY
-	call	DISPLAY_ALL
 	call	GAME_DELAY
-	call	DISPLAY_ALL
 	call	GAME_DELAY
-	call	DISPLAY_ALL
 	call	GAME_DELAY  
-	call	DISPLAY_ALL
 	call	GAME_DELAY
-	call	DISPLAY_ALL
 	call	GAME_DELAY
-	call	DISPLAY_ALL
 	call	GAME_DELAY
-	call	DISPLAY_ALL
 	call	GAME_DELAY 
 	rjmp	GAME_LOOP
 
@@ -315,6 +338,11 @@ left_bounds:
 tail_moved:
 	ret
 
+NEW_APPLE:
+	lds		r16, SEED
+	andi	r16, $0F
+	sts		r16, A
+
 GAME_DELAY:
 	ldi		r18, $FF//$03	//<60fps
     ldi		r19, $FF//$20	//
@@ -323,7 +351,31 @@ game_delay_inner:
     brne	game_delay_inner 
     dec		r18
     brne	game_delay_inner
-    ret   
+    ret 
+	
+INTERUPT_INIT:
+	;skärm interuppt
+	ldi		r16, $12
+	sts		TCNT1L, r16
+	ldi		r16, $7A
+	sts		TCNT1H, r16
+	ldi		r16, (0 << CS10) | (1 << CS11) | (0 << CS12);
+	sts		TCCR1B, r16
+	clr		r16
+	sts		TCCR1A, r16
+	ldi		r16, (1 << TOIE1)
+	sts		TIMSK1, r16
+	;seed interupt
+	ldi		r16, $12
+	sts		TCNT2, r16
+	ldi		r16, (1 << CS20) | (0 << CS21) | (0 << CS22);
+	sts		TCCR2B, r16
+	clr		r16
+	sts		TCCR2A, r16
+	ldi		r16, (1 << TOIE2)
+	sts		TIMSK1, r16
+	sei
+	ret  
 
 TEST:
 	call	SOUND
