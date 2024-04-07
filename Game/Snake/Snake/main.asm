@@ -13,9 +13,8 @@
 ;macros
 	.macro	inc_seed
 		lds		r16, SEED
-		ldi		r17, $03
-		adc		r16, r17
-		andi	r16, $77
+		ldi		r17, $31
+		add		r16, r17
 		sts		SEED, r16
 	.endmacro
 		
@@ -141,6 +140,7 @@ x_same:
 	call	SOUND
 	rjmp	check_done*/
 no_same:
+	call	NEW_APPLE	//remove apple spawn new apple
 	call	MOVE_SNAKE_TAIL
 check_done:
 	//dec		XL
@@ -259,9 +259,6 @@ return:
 MOVE_SNAKE_HEAD:
 	ld		r16, X+
 	ld		r17, X+
-	//cpi		XL, $80
-	//brlo	new_head_pos
-reset_head:
 	andi	XL, $7F
 new_head_pos:
 	lds		r18, SNAKE_DIR
@@ -311,9 +308,6 @@ check_head_stop:
 	cpi		r17, 7		//left bounds
 	breq	left_bounds
 move_tail:
-	//cpi		YL, $80
-	//brlo	new_tail_pos
-reset_tail:
 	andi	YL, $7F
 new_tail_pos:
 	inc		YL
@@ -340,8 +334,30 @@ tail_moved:
 
 NEW_APPLE:
 	lds		r16, SEED
-	andi	r16, $0F
-	sts		r16, A
+	andi	r16, $07
+	sts		APPLE_POS_X, r16 
+	lds		r17, SEED
+	andi	r17, $70
+	lsr		r17
+	lsr		r17
+	lsr		r17
+	lsr		r17
+	sts		APPLE_POS_Y, r17
+	movw	Z, Y
+check_apple_spawn:
+	ld		r18, Z+
+	cp		r18, r17
+	breq	NEW_APPLE
+	ld		r18, Z+
+	cp		r18, r16
+	breq	NEW_APPLE
+	andi	ZL, $7F
+	mov		r19, ZL
+	subi	r19, 2
+	andi	r19, $7F
+	cp		r19, XL
+	brne	check_apple_spawn
+	ret
 
 GAME_DELAY:
 	ldi		r18, $FF//$03	//<60fps
