@@ -28,9 +28,12 @@ dd_loop:
 	call	SPI_SEND;
 
 	call	CLEAR_LATCH
+
 	inc		r16
 	cpi		r16, 9
 	brne	dd_loop
+
+	call	CLR_DAMX
 
 	pop		ZH
 	pop		ZL

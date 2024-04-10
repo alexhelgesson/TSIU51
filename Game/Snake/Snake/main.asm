@@ -12,10 +12,33 @@
 
 ;macros
 	.macro	inc_seed
+		push	r16
+		push	r17
 		lds		r16, SEED
 		ldi		r17, $31
 		add		r16, r17
 		sts		SEED, r16
+		pop		r17
+		pop		r16
+	.endmacro
+
+	.macro	set_collide
+		push	r16
+		ldi		r16, 1
+		sts		COLLIDE, r16
+		pop		r16
+	.endmacro
+		
+	.macro	clr_collide
+		push	r16
+		ldi		r16, 0
+		sts		COLLIDE, r16
+		pop		r16
+	.endmacro
+		
+	.macro	inc_tail
+		adiw	Y, 2
+		andi	YL, $7F
 	.endmacro
 		
 
@@ -26,6 +49,7 @@
 	APPLE_POS_X:	.byte	1	;Apple pos on map
 	APPLE_POS_Y:	.byte	1	;Apple pos on map
 	SEED:			.byte	1	;apple spawn
+	COLLIDE:		.byte	1	;01 if snake has already collided, 00 else
 	.include	"JS_driver_variabels.asm"
 	.include	"SEGMENTDISP_driver_variables.asm"
 	.include	"DAMX_driver_variabels.asm"
@@ -53,9 +77,7 @@ BEGIN:
 
 	call	HW_INIT
 	call	SW_INIT
-	call	INTERUPT_INIT
 
-	call	DISPLAY_ALL
 	rjmp	GAME_LOOP
 
 	rjmp	TEST
@@ -70,6 +92,7 @@ HW_INIT:
 
 SW_INIT:
 	call	SOFT_START
+	call	INTERUPT_INIT
 	ret
 
 SOFT_START:
@@ -77,7 +100,6 @@ SOFT_START:
 	ldi		XH, high(SNAKEBODY)
 	ldi		YL,	low(SNAKEBODY)
 	ldi		YH, high(SNAKEBODY)
-
 	
 	ldi		r16, 3
 	st		X+, r16
@@ -93,7 +115,6 @@ SOFT_START:
 	st		X, r16
 	dec		XL
 
-	
 	ldi		r16, 1
 	sts		APPLE_POS_X, r16
 	ldi		r16, 3
@@ -104,46 +125,76 @@ SOFT_START:
 	ret	
 
 INTR_FRAME:
+	push	r16
+	lds		r16, sreg
+	push	r16
+	push	ZL
+	push	ZH
+	push	r22
+	push	r23
+	push	r18
+	push	r17
+
 	call	DISPLAY_ALL
 	inc_seed
 	ldi		r16, $12
 	sts		TCNT1L, r16
 	ldi		r16, $7A
 	sts		TCNT1H, r16
-	ldi		r16, (1 << TOIE1)
+	ldi		r16, (1 << TOIE1)	//måste man enabla igen????
 	sts		TIMSK1, r16
+
+	pop		r17
+	pop		r18
+	pop		r23
+	pop		r22
+	pop		ZH
+	pop		ZL
+	pop		r16
+	sts		sreg, r16
+	pop		r16
 	reti
 
 INTR_SEED:
+	push	r16
+	lds		r16, sreg
+	push	r16
+	push	r17
+
 	inc_seed
 	ldi		r16, $12
 	sts		TCNT2, r16
-	ldi		r16, (1 << TOIE2)
+	ldi		r16, (1 << TOIE2)	//måste man enabla igen????
 	sts		TIMSK2, r16
+
+	pop		r17
+	pop		r16
+	sts		sreg, r16
+	pop		r16
 	reti
 
 GAME_LOOP:
 	//CHECK IF SNAKE LENGHT 64, if so reset
 	call	SET_DIR
 	call	MOVE_SNAKE_HEAD
-	/*ld		r16, X+
+	movw	Z, X
+	ld		r16, Z
 	lds		r17, APPLE_POS_Y
 	cp		r16, r17
 	brne	no_same
 y_same:
-	ld		r16, X
+	ldd		r16, Z + 1
 	lds		r17, APPLE_POS_X
 	breq	no_same
 x_same:
-	//call	NEW_APPLE	//remove apple spawn new apple
+	call	NEW_APPLE	//remove apple spawn new apple
 	//call	INC_SCORE	//+1 score
 	call	SOUND
-	rjmp	check_done*/
+	rjmp	check_done
 no_same:
-	call	NEW_APPLE	//remove apple spawn new apple
+	//call	NEW_APPLE	//remove apple spawn new apple
 	call	MOVE_SNAKE_TAIL
 check_done:
-	//dec		XL
 	//call	DISPLAY_SCORE
 	call	GAME_DELAY	//wait rutine so game dont go brrrrr
 	call	GAME_DELAY
@@ -195,14 +246,20 @@ display_snake_body:
 	breq	display_snake_head
 	rjmp	display_snake_body
 display_snake_head:
-	ld		r16, X+
+	ld		r16, X
 	ldi		ZL, low(DISP_B)
 	ldi		ZH, high(DISP_B)
 	add		ZL, r16
 	clr		r16
 	adc		ZH, r16
-	ld		r16, X
-	dec		XL
+	
+	push	YL
+	push	YH
+	movw	Y, X
+	ldd		r16, Y + 1	//kan ite göra displacement med X pekare :(
+	pop		YH
+	pop		YL
+
 	call	LD_DISP_TO_Z
 
 	call	DISPLAY_DAMX
@@ -257,9 +314,9 @@ return:
 	ret
 
 MOVE_SNAKE_HEAD:
-	ld		r16, X+
-	ld		r17, X+
-	andi	XL, $7F
+	movw	Z, X
+	ld		r16, Z
+	ldd		r17, Z + 1
 new_head_pos:
 	lds		r18, SNAKE_DIR
 	cpi		r18, up
@@ -270,65 +327,84 @@ new_head_pos:
 	breq	head_left
 head_right:
 	cpi		r17, 0
-	breq	head_moved
+	breq	head_at_wall
 	dec		r17
 	rjmp	head_moved
 head_up:
 	cpi		r16, 0
-	breq	head_moved
+	breq	head_at_wall
 	dec		r16
 	rjmp	head_moved
 head_down:
 	cpi		r16, 7
-	breq	head_moved
+	breq	head_at_wall
 	inc		r16
 	rjmp	head_moved
 head_left:
 	cpi		r17, 7
-	breq	head_moved
+	breq	head_at_wall
 	inc		r17
 head_moved:
-	st		X+, r16
-	st		X, r17
-	dec		XL
+	adiw	X, 2
+	andi	XL, $7F
+	movw	Z, X
+	st		Z, r16
+	std		Z + 1, r17
+	ret
+head_at_wall:
 	ret
 
 MOVE_SNAKE_TAIL:
-	ld		r16, X+
-	ld		r17, X
+	movw	Z, X
+	ld		r16, Z
+	ldd		r17, Z + 1
 	lds		r18, SNAKE_DIR
-	dec		XL
+	lds		r19, COLLIDE
 check_head_stop:
+check_right:
 	cpi		r17, 0		//right bounds
 	breq	right_bounds
+check_up:
 	cpi		r16, 0		//up bounds
 	breq	up_bounds
+check_down:
 	cpi		r16, 7		//down bounds
 	breq	down_bounds
+check_left:	
 	cpi		r17, 7		//left bounds
 	breq	left_bounds
-move_tail:
-	andi	YL, $7F
+
 new_tail_pos:
-	inc		YL
-	inc		YL
+	clr_collide
+	inc_tail
 	rjmp	tail_moved
 right_bounds:
 	cpi		r18, right
-	brne	new_tail_pos
-	rjmp	tail_moved	
+	brne	check_up
+	cpi		r19, 0
+	brne	tail_moved
+	rjmp	first_collide	
 up_bounds:
 	cpi		r18, up
-	brne	new_tail_pos
-	rjmp	tail_moved	
+	brne	check_down
+	cpi		r19, 0
+	brne	tail_moved
+	rjmp	first_collide	
 down_bounds:
 	cpi		r18, down
-	brne	new_tail_pos
-	rjmp	tail_moved	
+	brne	check_left
+	cpi		r19, 0
+	brne	tail_moved
+	rjmp	first_collide	
 left_bounds:
 	cpi		r18, left
 	brne	new_tail_pos
-	rjmp	tail_moved	
+	cpi		r19, 0
+	brne	tail_moved
+	rjmp	first_collide
+first_collide:
+	set_collide
+	inc_tail		
 tail_moved:
 	ret
 
@@ -360,8 +436,8 @@ check_apple_spawn:
 	ret
 
 GAME_DELAY:
-	ldi		r18, $FF//$03	//<60fps
-    ldi		r19, $FF//$20	//
+	ldi		r18, $FF
+    ldi		r19, $FF
 game_delay_inner:
     dec		r19 
     brne	game_delay_inner 
