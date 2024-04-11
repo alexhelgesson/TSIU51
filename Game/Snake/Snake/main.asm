@@ -1,74 +1,80 @@
 ;constants
-	.equ	right		=	0
-	.equ	down		=	1
-	.equ	left		=	2
-	.equ	up			=	3
-	.equ	SNAKEBODY	=	$0200
-	.equ	F_CPU		=   16000000
+.equ	right		=	0
+.equ	down		=	1
+.equ	left		=	2
+.equ	up			=	3
+.equ	SNAKEBODY	=	$0300
+.equ	F_CPU		=   16000000
 
-	.include	"SEGMENTDISP_driver_constants.asm"
-	.include	"SPEAKER_driver_constants.asm"
-	.include	"DAMX_driver_constants.asm"
+.include	"SEGMENTDISP_driver_constants.asm"
+.include	"SPEAKER_driver_constants.asm"
+.include	"DAMX_driver_constants.asm"
 
 ;macros
-	.macro	inc_seed
-		push	r16
-		push	r17
-		lds		r16, SEED
-		ldi		r17, $31
-		add		r16, r17
-		sts		SEED, r16
-		pop		r17
-		pop		r16
-	.endmacro
+.macro	inc_seed
+	push	r16
+	push	r17
+	lds		r16, SEED
+	ldi		r17, $31
+	add		r16, r17
+	sts		SEED, r16
+	pop		r17
+	pop		r16
+.endmacro
 
-	.macro	set_collide
-		push	r16
-		ldi		r16, 1
-		sts		COLLIDE, r16
-		pop		r16
-	.endmacro
+.macro	set_collide
+	push	r16
+	ldi		r16, 1
+	sts		COLLIDE, r16
+	pop		r16
+.endmacro
 		
-	.macro	clr_collide
-		push	r16
-		ldi		r16, 0
-		sts		COLLIDE, r16
-		pop		r16
-	.endmacro
+.macro	clr_collide
+	push	r16
+	ldi		r16, 0
+	sts		COLLIDE, r16
+	pop		r16
+.endmacro
 		
-	.macro	inc_tail
-		adiw	Y, 2
-		andi	YL, $7F
-	.endmacro
+.macro	inc_tail
+	adiw	Y, 2
+	andi	YL, $7F
+.endmacro
 		
 
 ;variables
-	.dseg
-	.org	SRAM_START
+.dseg
+.org	SRAM_START
 	SNAKE_DIR:		.byte	1	;0=right, 1=down, 2=left, 3=up
 	APPLE_POS_X:	.byte	1	;Apple pos on map
 	APPLE_POS_Y:	.byte	1	;Apple pos on map
 	SEED:			.byte	1	;apple spawn
-	COLLIDE:		.byte	1	;01 if snake has already collided, 00 else
+	COLLIDE:		.byte	1	;01 if snake has already collided with wall, 00 else
+	SCORE:			.byte	1	;score duh
 	.include	"JS_driver_variabels.asm"
 	.include	"SEGMENTDISP_driver_variables.asm"
 	.include	"DAMX_driver_variabels.asm"
-	.org	SNAKEBODY
+.org	SNAKEBODY
 	SNAKE:			.byte	128
 
 ;codesegment
-	.cseg
-	.org	$0
+.cseg
+.org	$0
 	jmp		BEGIN
-	.org	OVF2addr
+.org	OVF2addr
 	jmp		INTR_SEED
-	.org	OVF1addr
+.org	OVF1addr
 	jmp		INTR_FRAME
 	
-	;tables
+;tables
+//no tables :)
 
 ;GAMECODE
 
+/*
+	start of program
+	Initiates stackptr	
+*/
 BEGIN:
 	ldi		r16, HIGH(RAMEND)
 	out		SPH, r16
@@ -82,25 +88,62 @@ BEGIN:
 
 	rjmp	TEST
 
+/*
+	Initiates all hardware
+*/
 HW_INIT:
-	
 	call	JOY_INIT
 	call	SPEAKER_INIT
 	call	SPI_MASTERINIT
-
 	ret
 
+/*
+	Initiates sofware for game
+*/
 SW_INIT:
 	call	SOFT_START
 	call	INTERUPT_INIT
 	ret
 
+/*
+	Initiates counter-interuptions for seedcounting and displaying game on screen
+*/
+INTERUPT_INIT:
+	;skärm interuppt
+	ldi		r16, $12
+	sts		TCNT1L, r16
+	ldi		r16, $7A
+	sts		TCNT1H, r16		//store how often to interupt
+	ldi		r16, (0 << CS10) | (1 << CS11) | (0 << CS12);	//prescaler
+	sts		TCCR1B, r16
+	clr		r16
+	sts		TCCR1A, r16
+	ldi		r16, (1 << TOIE1)
+	sts		TIMSK1, r16
+	;seed interupt
+	ldi		r16, $12
+	sts		TCNT2, r16		//interup timer
+	ldi		r16, (1 << CS20) | (0 << CS21) | (0 << CS22);	//prescaler
+	sts		TCCR2B, r16
+	clr		r16
+	sts		TCCR2A, r16
+	ldi		r16, (1 << TOIE2)
+	sts		TIMSK1, r16
+	sei
+	ret  
+
+/*
+	Sets all startvalues for game
+*/
 SOFT_START:
+	//Xptr is dedicated to pointing at head of snake in sram
+	//Yptr is dedicated to pointing at tail of snake in sram
 	ldi		XL, low(SNAKEBODY)
 	ldi		XH, high(SNAKEBODY)
 	ldi		YL,	low(SNAKEBODY)
 	ldi		YH, high(SNAKEBODY)
 	
+	//sets snakespawn
 	ldi		r16, 3
 	st		X+, r16
 	ldi		r16, 6
@@ -115,15 +158,25 @@ SOFT_START:
 	st		X, r16
 	dec		XL
 
+	//sets applespawn
 	ldi		r16, 1
 	sts		APPLE_POS_X, r16
 	ldi		r16, 3
 	sts		APPLE_POS_Y, r16
 
+	//sets start direction of snake to right
 	ldi		r16, right
 	sts		SNAKE_DIR, r16
+
+	//clear score
+	clr		r16
+	sts		SCORE, r16
 	ret	
 
+/*
+	Interuption for displaying game on screen
+	also increases seed extra time, can't hurt
+*/
 INTR_FRAME:
 	push	r16
 	lds		r16, sreg
@@ -137,6 +190,7 @@ INTR_FRAME:
 
 	call	DISPLAY_ALL
 	inc_seed
+	//reset counter
 	ldi		r16, $12
 	sts		TCNT1L, r16
 	ldi		r16, $7A
@@ -155,6 +209,9 @@ INTR_FRAME:
 	pop		r16
 	reti
 
+/*
+	Interuption for increasing seed
+*/
 INTR_SEED:
 	push	r16
 	lds		r16, sreg
@@ -162,6 +219,7 @@ INTR_SEED:
 	push	r17
 
 	inc_seed
+	//resets counter
 	ldi		r16, $12
 	sts		TCNT2, r16
 	ldi		r16, (1 << TOIE2)	//måste man enabla igen????
@@ -174,29 +232,29 @@ INTR_SEED:
 	reti
 
 GAME_LOOP:
-	//CHECK IF SNAKE LENGHT 64, if so reset
 	call	SET_DIR
 	call	MOVE_SNAKE_HEAD
+	//Check if snake head is on apple
 	movw	Z, X
 	ld		r16, Z
 	lds		r17, APPLE_POS_Y
 	cp		r16, r17
-	brne	no_same
-y_same:
+	brne	head_not_on_apple
 	ldd		r16, Z + 1
 	lds		r17, APPLE_POS_X
-	breq	no_same
-x_same:
-	call	NEW_APPLE	//remove apple spawn new apple
-	//call	INC_SCORE	//+1 score
+	cp		r16, r17
+	brne	head_not_on_apple
+	//What happens if head on apple
+	call	NEW_APPLE
+	call	INC_SCORE
 	call	SOUND
 	rjmp	check_done
-no_same:
-	//call	NEW_APPLE	//remove apple spawn new apple
+head_not_on_apple:
 	call	MOVE_SNAKE_TAIL
 check_done:
-	//call	DISPLAY_SCORE
-	call	GAME_DELAY	//wait rutine so game dont go brrrrr
+	call	DISPLAY_SCORE
+	//wait rutine so game dont go brrrrr
+	call	GAME_DELAY	
 	call	GAME_DELAY
 	call	GAME_DELAY
 	call	GAME_DELAY
@@ -207,6 +265,9 @@ check_done:
 	call	GAME_DELAY 
 	rjmp	GAME_LOOP
 
+/*
+	Loads what should be displayed into v_mem
+*/
 DISPLAY_ALL:
 	call	CLEAR_VMEM
 display_apple:
@@ -243,8 +304,8 @@ display_snake_body:
 	pop		ZL
 	andi	ZL, $7F
 	cp		ZL, XL
-	breq	display_snake_head
-	rjmp	display_snake_body
+	brne	display_snake_body
+
 display_snake_head:
 	ld		r16, X
 	ldi		ZL, low(DISP_B)
@@ -252,19 +313,21 @@ display_snake_head:
 	add		ZL, r16
 	clr		r16
 	adc		ZH, r16
-	
-	push	YL
-	push	YH
-	movw	Y, X
-	ldd		r16, Y + 1	//kan ite göra displacement med X pekare :(
-	pop		YH
-	pop		YL
-
+	push	ZL
+	push	ZH
+	movw	Z, X
+	ldd		r16, Z + 1	//kan ite göra displacement med X pekare :(
+	pop		ZH
+	pop		ZL
 	call	LD_DISP_TO_Z
 
+	//Displays everything in vmem
 	call	DISPLAY_DAMX
 	ret
 
+/*
+	Help-rutine for display
+*/
 LD_DISP_TO_Z:
 	call	POS_TO_VRAM
 	ld		r18, Z
@@ -272,6 +335,9 @@ LD_DISP_TO_Z:
 	st		Z, r18
 	ret
 
+/*
+	Help-rutine to get right ypos in sram "2d array"
+*/
 POS_TO_VRAM:
 	ldi		r17, 1
 pos_x_to_vram_loop:
@@ -283,11 +349,15 @@ pos_x_to_vram_loop:
 pos_to_vram_done:
 	ret
 
+/*
+	Set the direction snake should move in from read joystick
+*/
 SET_DIR:
 	call	READ_JOY_L
 	lds		r16, JOY_L_H
 	lds		r17, JOY_L_V
-horizontal:
+
+	//checks limit
 	cpi		r16, $00
 	breq	set_dir_left
 	cpi		r16, $03
@@ -313,6 +383,10 @@ store_dir:
 return:
 	ret
 
+/*
+	Moves head in right direction
+	if head not running into wall
+*/
 MOVE_SNAKE_HEAD:
 	movw	Z, X
 	ld		r16, Z
@@ -354,6 +428,10 @@ head_moved:
 head_at_wall:
 	ret
 
+/*
+	Moves snake after head
+	if head hasn't hit wall 
+*/
 MOVE_SNAKE_TAIL:
 	movw	Z, X
 	ld		r16, Z
@@ -361,6 +439,7 @@ MOVE_SNAKE_TAIL:
 	lds		r18, SNAKE_DIR
 	lds		r19, COLLIDE
 check_head_stop:
+	//Check if head is at wall
 check_right:
 	cpi		r17, 0		//right bounds
 	breq	right_bounds
@@ -373,11 +452,12 @@ check_down:
 check_left:	
 	cpi		r17, 7		//left bounds
 	breq	left_bounds
-
 new_tail_pos:
+	//head isnt at wall
 	clr_collide
 	inc_tail
 	rjmp	tail_moved
+	//*_bounds check if direction is into wall if head is at wall and if it has hit it before
 right_bounds:
 	cpi		r18, right
 	brne	check_up
@@ -403,12 +483,17 @@ left_bounds:
 	brne	tail_moved
 	rjmp	first_collide
 first_collide:
+	//if head hasn't hit wall before tail still need increase
 	set_collide
 	inc_tail		
 tail_moved:
 	ret
 
+/*
+	Spawns new apple on empty cordinate
+*/
 NEW_APPLE:
+	//Gets new cordinates for apple from seed
 	lds		r16, SEED
 	andi	r16, $07
 	sts		APPLE_POS_X, r16 
@@ -421,12 +506,21 @@ NEW_APPLE:
 	sts		APPLE_POS_Y, r17
 	movw	Z, Y
 check_apple_spawn:
+	//check if new apple cords not on snake else new cords
+	clr		r19		//count if both x and y is same
 	ld		r18, Z+
 	cp		r18, r17
-	breq	NEW_APPLE
+	brne	apple_first
+	inc		r19
+apple_first:
 	ld		r18, Z+
 	cp		r18, r16
+	brne	apple_second
+	inc		r19
+apple_second:
+	cpi		r19, 2	//checks if both x and y was same
 	breq	NEW_APPLE
+	//fix ptr to mem
 	andi	ZL, $7F
 	mov		r19, ZL
 	subi	r19, 2
@@ -435,6 +529,52 @@ check_apple_spawn:
 	brne	check_apple_spawn
 	ret
 
+/*
+	Increases score by one in decimal format
+*/
+INC_SCORE:
+	//Isolate tens-bits and singles-bits
+	lds		r16, SCORE
+	andi	r16, $0F
+	lds		r17, SCORE
+	andi	r17, $F0
+inc_singles_score:
+	inc		r16
+	cpi		r16, $0A
+	brne	combine_score
+inc_tens_score:
+	clr		r16
+	ldi		r18, $10
+	add		r17, r18
+	cpi		r17, $A0
+	brne	combine_score
+	clr		r17
+combine_score:
+	or		r17, r16
+	sts		SCORE, r17
+	ret
+
+/*
+	Displays score
+*/
+DISPLAY_SCORE:
+	lds		r16, SCORE
+	push	XL					;GLÖM INTE INNAN SKÄRM!!!!!!!!!!
+	push	XH
+	push	ZL
+	push	ZH
+	call	GET_NUMBER_TO_DISPLAY
+	st		X,	r16
+	call	WRITE_TO_7SEG
+	pop		ZH
+	pop		ZL
+	pop		XH
+	pop		XL
+	ret
+
+/*
+	Fix so loop doesn't need to call 10 times
+*/
 GAME_DELAY:
 	ldi		r18, $FF
     ldi		r19, $FF
@@ -445,30 +585,10 @@ game_delay_inner:
     brne	game_delay_inner
     ret 
 	
-INTERUPT_INIT:
-	;skärm interuppt
-	ldi		r16, $12
-	sts		TCNT1L, r16
-	ldi		r16, $7A
-	sts		TCNT1H, r16
-	ldi		r16, (0 << CS10) | (1 << CS11) | (0 << CS12);
-	sts		TCCR1B, r16
-	clr		r16
-	sts		TCCR1A, r16
-	ldi		r16, (1 << TOIE1)
-	sts		TIMSK1, r16
-	;seed interupt
-	ldi		r16, $12
-	sts		TCNT2, r16
-	ldi		r16, (1 << CS20) | (0 << CS21) | (0 << CS22);
-	sts		TCCR2B, r16
-	clr		r16
-	sts		TCCR2A, r16
-	ldi		r16, (1 << TOIE2)
-	sts		TIMSK1, r16
-	sei
-	ret  
 
+/*
+	DELETE WHEN FINISHED
+*/
 TEST:
 	call	SOUND
 endtest:
