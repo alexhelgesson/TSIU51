@@ -3,21 +3,11 @@ SEG_TAB:
 	.db		$3F, $06, $5B, $4F, $66, $6D, $7D, $07, $7F, $6F, $77, $7C, $39, $5E, $79, $71 
 
 WRITE_TO_7SEG:
-	push	ZL
-	push	ZH
-	push	r16
-	push	r17
-	push	r20
 	call	GET_LEFT_BYTE
 	call	GET_RIGHT_BYTE
 	call	DECODE
 	call	RIGHT_SEG
 	call	LEFT_SEG
-	pop		r20
-	pop		r17
-	pop		r16
-	pop		ZH
-	pop		ZL
 	ret
 
 GET_LEFT_BYTE:

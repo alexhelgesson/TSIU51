@@ -36,12 +36,12 @@
   <FILE>Snake.lss</FILE>
  </OUTPUT_FILES>
  <LABELS>
-  <SNAKE_DIR><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>48</LINE></SNAKE_DIR>
-  <APPLE_POS_X><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>49</LINE></APPLE_POS_X>
-  <APPLE_POS_Y><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>50</LINE></APPLE_POS_Y>
-  <SEED><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>51</LINE></SEED>
-  <COLLIDE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>52</LINE></COLLIDE>
-  <SCORE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>53</LINE></SCORE>
+  <SNAKE_DIR><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>49</LINE></SNAKE_DIR>
+  <APPLE_POS_X><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>50</LINE></APPLE_POS_X>
+  <APPLE_POS_Y><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>51</LINE></APPLE_POS_Y>
+  <SEED><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>52</LINE></SEED>
+  <COLLIDE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>53</LINE></COLLIDE>
+  <SCORE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>54</LINE></SCORE>
   <JOY_L_V><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\JS_driver_variabels.asm</FILE><LINE>1</LINE></JOY_L_V>
   <JOY_L_H><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\JS_driver_variabels.asm</FILE><LINE>2</LINE></JOY_L_H>
   <DATA><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_DRIVER_VARIABLES.asm</FILE><LINE>2</LINE></DATA>
@@ -57,83 +57,85 @@
   <DISP_B><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver_variabels.asm</FILE><LINE>1</LINE></DISP_B>
   <DISP_R><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver_variabels.asm</FILE><LINE>2</LINE></DISP_R>
   <DISP_G><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver_variabels.asm</FILE><LINE>3</LINE></DISP_G>
-  <SNAKE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>58</LINE></SNAKE>
-  <BEGIN><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>78</LINE></BEGIN>
-  <INTR_SEED><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>213</LINE></INTR_SEED>
-  <INTR_FRAME><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>178</LINE></INTR_FRAME>
-  <HW_INIT><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>92</LINE></HW_INIT>
-  <SW_INIT><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>101</LINE></SW_INIT>
-  <GAME_LOOP><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>232</LINE></GAME_LOOP>
+  <SNAKE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>59</LINE></SNAKE>
+  <BEGIN><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>79</LINE></BEGIN>
+  <INTR_SEED><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>214</LINE></INTR_SEED>
+  <INTR_FRAME><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>179</LINE></INTR_FRAME>
+  <HW_INIT><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>93</LINE></HW_INIT>
+  <SW_INIT><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>102</LINE></SW_INIT>
+  <GAME_LOOP><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>233</LINE></GAME_LOOP>
   <JOY_INIT><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>3</LINE></JOY_INIT>
-  <SPEAKER_INIT><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>35</LINE></SPEAKER_INIT>
-  <SPI_MASTERINIT><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>119</LINE></SPI_MASTERINIT>
-  <SOFT_START><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>136</LINE></SOFT_START>
-  <INTERUPT_INIT><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>109</LINE></INTERUPT_INIT>
-  <DISPLAY_ALL><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>269</LINE></DISPLAY_ALL>
-  <SET_DIR><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>353</LINE></SET_DIR>
-  <MOVE_SNAKE_HEAD><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>388</LINE></MOVE_SNAKE_HEAD>
-  <head_not_on_apple><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>250</LINE></head_not_on_apple>
-  <NEW_APPLE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>493</LINE></NEW_APPLE>
-  <INC_SCORE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>533</LINE></INC_SCORE>
+  <SPEAKER_INIT><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>27</LINE></SPEAKER_INIT>
+  <SPI_MASTERINIT><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>109</LINE></SPI_MASTERINIT>
+  <SOFT_START><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>137</LINE></SOFT_START>
+  <INTERUPT_INIT><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>110</LINE></INTERUPT_INIT>
+  <DISPLAY_ALL><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>261</LINE></DISPLAY_ALL>
+  <SET_DIR><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>345</LINE></SET_DIR>
+  <MOVE_SNAKE_HEAD><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>380</LINE></MOVE_SNAKE_HEAD>
+  <head_not_on_apple><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>251</LINE></head_not_on_apple>
+  <NEW_APPLE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>485</LINE></NEW_APPLE>
+  <INC_SCORE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>525</LINE></INC_SCORE>
   <SOUND><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>1</LINE></SOUND>
-  <check_done><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>252</LINE></check_done>
-  <MOVE_SNAKE_TAIL><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>433</LINE></MOVE_SNAKE_TAIL>
-  <DISPLAY_SCORE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>558</LINE></DISPLAY_SCORE>
-  <GAME_DELAY><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>567</LINE></GAME_DELAY>
-  <CLEAR_VMEM><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>98</LINE></CLEAR_VMEM>
-  <display_apple><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>271</LINE></display_apple>
-  <LD_DISP_TO_Z><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>329</LINE></LD_DISP_TO_Z>
-  <display_snake_body><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>282</LINE></display_snake_body>
-  <display_snake_head><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>307</LINE></display_snake_head>
+  <check_done><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>253</LINE></check_done>
+  <MOVE_SNAKE_TAIL><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>425</LINE></MOVE_SNAKE_TAIL>
+  <DISPLAY_SCORE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>550</LINE></DISPLAY_SCORE>
+  <GAME_DELAY><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>559</LINE></GAME_DELAY>
+  <CLEAR_VMEM><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>88</LINE></CLEAR_VMEM>
+  <display_apple><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>263</LINE></display_apple>
+  <LD_DISP_TO_Z><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>321</LINE></LD_DISP_TO_Z>
+  <display_snake_body><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>274</LINE></display_snake_body>
+  <display_snake_head><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>299</LINE></display_snake_head>
   <DISPLAY_DAMX><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>1</LINE></DISPLAY_DAMX>
-  <POS_TO_VRAM><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>339</LINE></POS_TO_VRAM>
-  <pos_x_to_vram_loop><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>341</LINE></pos_x_to_vram_loop>
-  <pos_to_vram_done><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>347</LINE></pos_to_vram_done>
+  <POS_TO_VRAM><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>331</LINE></POS_TO_VRAM>
+  <pos_x_to_vram_loop><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>333</LINE></pos_x_to_vram_loop>
+  <pos_to_vram_done><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>339</LINE></pos_to_vram_done>
   <READ_JOY_L><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>17</LINE></READ_JOY_L>
-  <set_dir_left><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>368</LINE></set_dir_left>
-  <set_dir_right><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>371</LINE></set_dir_right>
-  <set_dir_down><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>374</LINE></set_dir_down>
-  <set_dir_up><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>377</LINE></set_dir_up>
-  <return><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>381</LINE></return>
-  <store_dir><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>379</LINE></store_dir>
-  <new_head_pos><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>392</LINE></new_head_pos>
-  <head_up><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>405</LINE></head_up>
-  <head_down><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>410</LINE></head_down>
-  <head_left><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>415</LINE></head_left>
-  <head_right><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>400</LINE></head_right>
-  <head_at_wall><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>426</LINE></head_at_wall>
-  <head_moved><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>419</LINE></head_moved>
-  <check_head_stop><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>439</LINE></check_head_stop>
-  <check_right><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>441</LINE></check_right>
-  <right_bounds><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>459</LINE></right_bounds>
-  <check_up><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>444</LINE></check_up>
-  <up_bounds><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>465</LINE></up_bounds>
-  <check_down><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>447</LINE></check_down>
-  <down_bounds><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>471</LINE></down_bounds>
-  <check_left><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>450</LINE></check_left>
-  <left_bounds><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>477</LINE></left_bounds>
-  <new_tail_pos><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>453</LINE></new_tail_pos>
-  <tail_moved><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>487</LINE></tail_moved>
-  <first_collide><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>483</LINE></first_collide>
-  <check_apple_spawn><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>506</LINE></check_apple_spawn>
-  <apple_first><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>513</LINE></apple_first>
-  <apple_second><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>518</LINE></apple_second>
-  <inc_singles_score><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>539</LINE></inc_singles_score>
-  <combine_score><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>550</LINE></combine_score>
-  <inc_tens_score><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>543</LINE></inc_tens_score>
+  <set_dir_left><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>360</LINE></set_dir_left>
+  <set_dir_right><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>363</LINE></set_dir_right>
+  <set_dir_down><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>366</LINE></set_dir_down>
+  <set_dir_up><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>369</LINE></set_dir_up>
+  <return><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>373</LINE></return>
+  <store_dir><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>371</LINE></store_dir>
+  <new_head_pos><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>384</LINE></new_head_pos>
+  <head_up><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>397</LINE></head_up>
+  <head_down><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>402</LINE></head_down>
+  <head_left><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>407</LINE></head_left>
+  <head_right><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>392</LINE></head_right>
+  <head_at_wall><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>418</LINE></head_at_wall>
+  <head_moved><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>411</LINE></head_moved>
+  <check_head_stop><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>431</LINE></check_head_stop>
+  <check_right><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>433</LINE></check_right>
+  <right_bounds><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>451</LINE></right_bounds>
+  <check_up><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>436</LINE></check_up>
+  <up_bounds><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>457</LINE></up_bounds>
+  <check_down><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>439</LINE></check_down>
+  <down_bounds><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>463</LINE></down_bounds>
+  <check_left><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>442</LINE></check_left>
+  <left_bounds><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>469</LINE></left_bounds>
+  <new_tail_pos><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>445</LINE></new_tail_pos>
+  <tail_moved><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>479</LINE></tail_moved>
+  <first_collide><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>475</LINE></first_collide>
+  <check_apple_spawn><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>498</LINE></check_apple_spawn>
+  <apple_first><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>505</LINE></apple_first>
+  <apple_second><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>510</LINE></apple_second>
+  <inc_singles_score><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>531</LINE></inc_singles_score>
+  <combine_score><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>542</LINE></combine_score>
+  <inc_tens_score><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>535</LINE></inc_tens_score>
   <WRITE_TO_7SEG><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>5</LINE></WRITE_TO_7SEG>
-  <game_delay_inner><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>570</LINE></game_delay_inner>
-  <START_ADC><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>41</LINE></START_ADC>
-  <waitforconv><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>45</LINE></waitforconv>
+  <game_delay_outer><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>561</LINE></game_delay_outer>
+  <game_delay_middle><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>563</LINE></game_delay_middle>
+  <game_delay_inner><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\main.asm</FILE><LINE>565</LINE></game_delay_inner>
+  <START_ADC><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>37</LINE></START_ADC>
+  <waitforconv><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\JS_driver.asm</FILE><LINE>41</LINE></waitforconv>
   <SEG_TAB><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>2</LINE></SEG_TAB>
-  <GET_LEFT_BYTE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>23</LINE></GET_LEFT_BYTE>
-  <GET_RIGHT_BYTE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>33</LINE></GET_RIGHT_BYTE>
-  <DECODE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>63</LINE></DECODE>
-  <RIGHT_SEG><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>39</LINE></RIGHT_SEG>
-  <LEFT_SEG><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>48</LINE></LEFT_SEG>
+  <GET_LEFT_BYTE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>13</LINE></GET_LEFT_BYTE>
+  <GET_RIGHT_BYTE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>23</LINE></GET_RIGHT_BYTE>
+  <DECODE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>53</LINE></DECODE>
+  <RIGHT_SEG><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>29</LINE></RIGHT_SEG>
+  <LEFT_SEG><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>38</LINE></LEFT_SEG>
   <MAKE_ADDR_SLA_RW><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_DRIVER.asm</FILE><LINE>3</LINE></MAKE_ADDR_SLA_RW>
   <TWI_SEND><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_DRIVER.asm</FILE><LINE>13</LINE></TWI_SEND>
-  <LOAD_SEG_POINTER><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>58</LINE></LOAD_SEG_POINTER>
+  <LOAD_SEG_POINTER><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SEGMENTDISP_driver.asm</FILE><LINE>48</LINE></LOAD_SEG_POINTER>
   <START><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_BUSS_MANIP.asm</FILE><LINE>1</LINE></START>
   <WAIT><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_DRIVER.asm</FILE><LINE>62</LINE></WAIT>
   <STOP><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_BUSS_MANIP.asm</FILE><LINE>8</LINE></STOP>
@@ -151,23 +153,23 @@
   <send_cont><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_DRIVER.asm</FILE><LINE>55</LINE></send_cont>
   <wait_oloop><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_DRIVER.asm</FILE><LINE>67</LINE></wait_oloop>
   <wait_iloop><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\TWI_DRIVER.asm</FILE><LINE>69</LINE></wait_iloop>
-  <SOUND_LOOP><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>7</LINE></SOUND_LOOP>
-  <SOUND_CYCLE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>17</LINE></SOUND_CYCLE>
-  <SOUND_DELAY><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>24</LINE></SOUND_DELAY>
-  <sound_delay_outer><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>26</LINE></sound_delay_outer>
-  <sound_delay_inner><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>28</LINE></sound_delay_inner>
-  <GET_DISP_B><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>53</LINE></GET_DISP_B>
-  <GET_DISP_G><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>58</LINE></GET_DISP_G>
-  <GET_DISP_R><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>63</LINE></GET_DISP_R>
-  <dd_loop><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>16</LINE></dd_loop>
-  <CLR_DAMX><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>79</LINE></CLR_DAMX>
-  <SPI_SEND><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>127</LINE></SPI_SEND>
-  <LSL_LOOP><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>68</LINE></LSL_LOOP>
-  <CLEAR_LATCH><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>92</LINE></CLEAR_LATCH>
-  <inner_lsl_loop><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>71</LINE></inner_lsl_loop>
-  <done_lsl_loop><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>76</LINE></done_lsl_loop>
-  <WAIT_SEND><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>129</LINE></WAIT_SEND>
-  <inner_clr_vmem><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>107</LINE></inner_clr_vmem>
-  <done_clr_vmem><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>112</LINE></done_clr_vmem>
+  <SOUND_LOOP><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>3</LINE></SOUND_LOOP>
+  <SOUND_CYCLE><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>9</LINE></SOUND_CYCLE>
+  <SOUND_DELAY><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>16</LINE></SOUND_DELAY>
+  <sound_delay_outer><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>18</LINE></sound_delay_outer>
+  <sound_delay_inner><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\SPEAKER_driver.asm</FILE><LINE>20</LINE></sound_delay_inner>
+  <GET_DISP_B><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>43</LINE></GET_DISP_B>
+  <GET_DISP_G><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>48</LINE></GET_DISP_G>
+  <GET_DISP_R><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>53</LINE></GET_DISP_R>
+  <dd_loop><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>11</LINE></dd_loop>
+  <CLR_DAMX><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>69</LINE></CLR_DAMX>
+  <SPI_SEND><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>117</LINE></SPI_SEND>
+  <LSL_LOOP><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>58</LINE></LSL_LOOP>
+  <CLEAR_LATCH><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>82</LINE></CLEAR_LATCH>
+  <inner_lsl_loop><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>61</LINE></inner_lsl_loop>
+  <done_lsl_loop><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>66</LINE></done_lsl_loop>
+  <WAIT_SEND><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>119</LINE></WAIT_SEND>
+  <inner_clr_vmem><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>97</LINE></inner_clr_vmem>
+  <done_clr_vmem><FILE>D:\programming\assembler\TSIU51\proj\Game\Snake\Snake\DAMX_driver.asm</FILE><LINE>102</LINE></done_clr_vmem>
  </LABELS>
 </ASSEMBLER_INFO>

@@ -5,6 +5,7 @@
 .equ	up			=	3
 .equ	SNAKEBODY	=	$0300
 .equ	F_CPU		=   16000000
+.equ	GD			=	$5F
 
 .include	"SEGMENTDISP_driver_constants.asm"
 .include	"SPEAKER_driver_constants.asm"
@@ -250,17 +251,8 @@ GAME_LOOP:
 head_not_on_apple:
 	call	MOVE_SNAKE_TAIL
 check_done:
-	call	DISPLAY_SCORE	//gör så det flimmrar
-	//wait rutine so game dont go brrrrr
-	call	GAME_DELAY	
-	call	GAME_DELAY
-	call	GAME_DELAY
-	call	GAME_DELAY
-	call	GAME_DELAY  
-	call	GAME_DELAY
-	call	GAME_DELAY
-	call	GAME_DELAY
-	call	GAME_DELAY 
+	call	DISPLAY_SCORE
+	call	GAME_DELAY	 
 	rjmp	GAME_LOOP
 
 /*
@@ -562,16 +554,21 @@ DISPLAY_SCORE:
 	ret
 
 /*
-	Fix so loop doesn't need to call 10 times
+	Game delay so game dont go brrrrrrrrrrrrrrrrrr
 */
 GAME_DELAY:
-	ldi		r18, $FF
-    ldi		r19, $FF
+	ldi		r18, GD
+game_delay_outer:
+	ldi		r19, GD
+game_delay_middle:
+	ldi		r20, GD
 game_delay_inner:
-    dec		r19 
+    dec		r20 
     brne	game_delay_inner 
+	dec		r19 
+    brne	game_delay_middle
     dec		r18
-    brne	game_delay_inner
+    brne	game_delay_outer
     ret 
 
 ;code includes
