@@ -86,8 +86,6 @@ BEGIN:
 
 	rjmp	GAME_LOOP
 
-	rjmp	TEST
-
 /*
 	Initiates all hardware
 */
@@ -252,7 +250,7 @@ GAME_LOOP:
 head_not_on_apple:
 	call	MOVE_SNAKE_TAIL
 check_done:
-	call	DISPLAY_SCORE
+	call	DISPLAY_SCORE	//gör så det flimmrar
 	//wait rutine so game dont go brrrrr
 	call	GAME_DELAY	
 	call	GAME_DELAY
@@ -559,17 +557,8 @@ combine_score:
 */
 DISPLAY_SCORE:
 	lds		r16, SCORE
-	push	XL					;GLÖM INTE INNAN SKÄRM!!!!!!!!!!
-	push	XH
-	push	ZL
-	push	ZH
-	call	GET_NUMBER_TO_DISPLAY
-	st		X,	r16
+	sts		NUMBER_TO_DISPLAY,	r16
 	call	WRITE_TO_7SEG
-	pop		ZH
-	pop		ZL
-	pop		XH
-	pop		XL
 	ret
 
 /*
@@ -584,35 +573,6 @@ game_delay_inner:
     dec		r18
     brne	game_delay_inner
     ret 
-	
-
-/*
-	DELETE WHEN FINISHED
-*/
-TEST:
-	call	SOUND
-endtest:
-	call	DISPLAY_ALL
-	call	READ_JOY_L
-	lds		r16, JOY_L_H
-	lsl		r16
-	lsl		r16
-	lsl		r16
-	lsl		r16
-	lds		r17, JOY_L_V
-	or		r16, r17
-	push	XL					;GLÖM INTE INNAN SKÄRM!!!!!!!!!!
-	push	XH
-	push	ZL
-	push	ZH
-	call	GET_NUMBER_TO_DISPLAY
-	st		X,	r16
-	call	WRITE_TO_7SEG
-	pop		ZH
-	pop		ZL
-	pop		XH
-	pop		XL
-	rjmp	endtest
 
 ;code includes
 
@@ -620,4 +580,4 @@ endtest:
 .include	"SEGMENTDISP_driver.asm"
 .include	"SPEAKER_driver.asm"
 .include	"DAMX_driver.asm"
-.include	"GETTERS.asm"
+

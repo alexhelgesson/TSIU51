@@ -5,6 +5,10 @@ DISPLAY_DAMX:
 	push	YH
 	push	ZL
 	push	ZH
+	push	r16
+	push	r17
+	push	r18
+
 	ldi		r16, 1
 	call	GET_DISP_B
 	call	GET_DISP_G
@@ -35,6 +39,9 @@ dd_loop:
 
 	call	CLR_DAMX
 
+	pop		r18
+	pop		r17
+	pop		r16
 	pop		ZH
 	pop		ZL
 	pop		YH
@@ -91,6 +98,8 @@ CLEAR_LATCH:
 CLEAR_VMEM:
 	push	XL
 	push	XH
+	push	r16
+	push	r17
 	ldi		XH, HIGH(DISP_B)
 	ldi		XL, LOW(DISP_B)
 	clr		r17
@@ -101,6 +110,8 @@ inner_clr_vmem:
 	st		X+, r17
 	jmp		inner_clr_vmem
 done_clr_vmem:
+	pop		r17
+	pop		r16
 	pop		XH
 	pop		XL
 	ret

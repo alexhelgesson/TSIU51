@@ -15,12 +15,7 @@ JOY_INIT:
 	ret
 
 READ_JOY_L:
-	push	XL
-	push	XH
-	push	YL
-	push	YH
-	push	ZL
-	push	ZH
+	push	r16
 
 	lds		r16, ADMUX
 	andi	r16, 0xf0
@@ -29,8 +24,7 @@ READ_JOY_L:
 	sts		ADMUX, r16
 	call	START_ADC
 	lds		r16, ADCH
-	call	GET_JOY_L_H
-	st		X, r16
+	sts		JOY_L_H, r16
 
 	lds		r16, ADMUX
 	andi	r16, 0xf0
@@ -39,15 +33,9 @@ READ_JOY_L:
 	sts		ADMUX, r16
 	call	START_ADC
 	lds		r16, ADCH
-	call	GET_JOY_L_V
-	st		X, r16
+	sts		JOY_L_V, r16
 
-	pop		ZH
-	pop		ZL
-	pop		YH
-	pop		YL
-	pop		XH
-	pop		XL
+	pop		r16
 	ret
 
 START_ADC:
@@ -58,14 +46,4 @@ waitforconv:
 	lds		r16, ADCSRA
 	sbrc	r16, ADSC
 	rjmp	waitforconv
-	ret
-
-GET_JOY_L_V:
-	ldi		XL, LOW(JOY_L_V)
-	ldi		XH, HIGH(JOY_L_V)
-	ret
-
-GET_JOY_L_H:
-	ldi		XL, LOW(JOY_L_H)
-	ldi		XH, HIGH(JOY_L_H)
 	ret
